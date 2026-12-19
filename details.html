@@ -294,13 +294,13 @@
               <li><strong>신규 도구 실효성 판단 및 조직 전환 — Cursor IDE 도입 주도 (2024.08~09)</strong>: 기존 자동완성 도구의 한계와 Cursor의 멀티파일 편집 실효성을 평가해 요금제(Pro vs Business) 비교·마이그레이션 가이드를 수립했고, PyCharm 유지 1인을 제외한 개발팀 사실상 전원 전환을 주도했습니다.</li>
               <li><strong>기존 예산 한계 돌파 &amp; 자율 선택 정책 설계 (2025.07~09)</strong>: 요금제 개편 이후 기존 개발 도구 예산만으로는 실무 병목이 풀리지 않음을 경영진·피플실에 근거로 제시해 AI 추가 예산 PoC(Claude Max 5x 포함) 승인을 이끌었고, 도구 통일 대신 개발자별 업무 특성에 맞춘 <strong>예산 기반 자율 선택 정책</strong>을 최초 제안·정착시켰습니다.</li>
               <li><strong>실사용 데이터 기반 사용량 관측 &amp; Max 20x 확대·리밸런싱 (2025.12~2026.12)</strong>: 실사용 병목과 ROI를 근거로 고사용량 인원 1인 1계정 Max 20x 합의(주간 소진량 50% 초과 기준)를 도출하는 한편, 실시간 AI 사용량 관측 대시보드(FastAPI + PostgreSQL + Next.js + SSE)를 구축해 유휴 구독(Cursor·Copilot 정리) 회수와 비용 배분·API 크레딧 상계를 직접 운영했습니다.</li>
-              <li><strong>diff-only 리뷰 한계 극복 — 전체 코드베이스 AI 리뷰·컨벤션 체계 개선 (2026)</strong>: diff만 보는 기존 리뷰봇의 구조적 한계를 발견해 전체 코드베이스를 읽는 Claude Code 기반 자동 리뷰(PR 오픈 시 자동 + 수동 full review)로 백엔드 저장소 일괄 전환을 결정했습니다. 프롬프트 파편화를 막기 위한 <strong>최소 부트로더 + 중앙 공통 스킬/컨벤션 참조 + 저장소별 규칙 오버라이드</strong>, 린터 스타일 <strong>단조 증가 규칙 코드(예: <code>PERF0001</code>)</strong>, 기계 판별 지침의 Ruff 린터 이관, 비개발자 친화 릴리즈 요약 방향을 제시·리뷰하고, CI 전용 계정·OAuth 자동 폴백·<code>bubblewrap</code> 샌드박스 러너 인프라를 지원했습니다. <em>(공통 스킬 마켓플레이스·<code>manage-conventions</code>·<code>AGENTS.md</code> 실구현은 백엔드 동료들이 주력 담당)</em></li>
+              <li><strong>AI 리뷰·컨벤션 체계 개선 (2026)</strong>: diff만 보는 기존 리뷰봇의 구조적 한계를 발견해 전체 코드베이스를 읽는 Claude Code 기반 자동 리뷰(PR 오픈 시 자동 + 수동 full review)로 백엔드 저장소 일괄 전환을 결정했습니다. 프롬프트 파편화를 막기 위한 <strong>최소 부트로더 + 중앙 공통 스킬/컨벤션 참조 + 저장소별 규칙 오버라이드</strong>, 린터 스타일 <strong>단조 증가 규칙 코드(예: <code>PERF0001</code>)</strong>, 기계 판별 지침의 Ruff 린터 이관, 비개발자 친화 릴리즈 요약 방향을 제시·리뷰·구현했습니다.</li>
             </ul>
 
             <h4>조직·코드리뷰 리딩 · 산학협력 &amp; Senior IC 전환</h4>
             <ul>
               <li><strong>코드리뷰 &amp; 기술 문화</strong>: 입사 2년차부터 연 100건 이상 꾸준히 리뷰해 <strong>2020~2026년 누적 타인 PR 코드리뷰 2,412건</strong>(Bitbucket 승인 246 + GitHub 리뷰 2,166)을 수행했습니다. 2023.05~2024.12 매주 화요일 백엔드 스터디(대규모 시스템 설계, Service Layer/FastAPI, Django Styleguide)와 월간 아키텍처 온보딩 세션을 운영했고, 2023.09에는 비공개 개발/레거시 채널을 공개 전환해 사내 지식 검색성을 높였습니다.</li>
-              <li><strong>조직 리딩 · 채용 (파트장 2023.05~2024.06 → 개발 1팀 팀장 2024.07~2026.05)</strong>: 백엔드 파트 7명에서 시작해 FE+BE 12명 규모의 Product 개발 1팀 팀장으로 채용(백엔드 4인 순환 면접 풀, 서류 스크리닝, 4개 채용 플랫폼 리딩), 연간 인사평가, FE/BE OKR 가이드라인, 4개 개발 조직 정기배포·권한 거버넌스 수립을 담당했습니다.</li>
+              <li><strong>조직 리딩 · 채용 (파트장 2023.05~2024.06 → 개발 1팀 팀장 2024.07~2026.05)</strong>: 직책자 이전부터 채용 과정의 핵심 의사결정자로 참여해 백엔드 4인 순환 면접 풀 운영·서류 스크리닝 등을 맡았으며, 이후 백엔드 파트 7명에서 시작해 FE+BE 12명 규모의 Product 개발 1팀 팀장으로 4개 채용 플랫폼 리딩, 연간 인사평가, FE/BE OKR 가이드라인, 4개 개발 조직 정기배포·권한 거버넌스 수립을 담당했습니다.</li>
               <li><strong>Senior IC 전환 (2026.05~)</strong>: 2026년 5월 자발적으로 팀장직을 이양하고 설계·구현·기술적 의사결정에 집중하는 <strong>Senior IC</strong>로 전환했습니다. 직접 코드를 작성한 <code>2020~2025</code> 기간(직접 머지 1,700+ PR · 리뷰 2,066건)에 이어, <code>2026</code>년에는 AI 코딩 에이전트(Agentic Dev)와의 협업을 병행하며 <strong>3,441 PR 머지 · 리뷰 346건</strong>(2026.12.19 기준)으로 다수 저장소의 기술 부채·보안·CI/CD·확장 과제를 처리했습니다.</li>
             </ul>
 
@@ -319,43 +319,43 @@
                   <tr>
                     <th scope="row" class="num">2020</th>
                     <td data-label="역할">Backend Developer</td>
-                    <td data-label="기여 지표" class="num">저장소 이관으로 확인 불가</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2020-12-01&amp;to=2020-12-31" target="_blank" rel="noopener noreferrer">2,138 커밋</a></td>
                     <td data-label="핵심 마일스톤"><strong>리얼클래스 2.0 단독 런칭</strong>, 초기 RDS/CDN FinOps</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2021</th>
                     <td data-label="역할">Backend Developer</td>
-                    <td data-label="기여 지표" class="num">361 PR · 리뷰 124</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2021-12-01&amp;to=2021-12-31" target="_blank" rel="noopener noreferrer">361 PR · 리뷰 124</a></td>
                     <td data-label="핵심 마일스톤">100일 챌린지/환급, 공통 Django·통합 백오피스 구축, Graviton(ARM64) 초기 도입·AWS RI/SP 설계·IAM MFA 강제·트래픽 폭주 복구</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2022</th>
                     <td data-label="역할">Senior BE</td>
-                    <td data-label="기여 지표" class="num">304 PR · 리뷰 282</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2022-12-01&amp;to=2022-12-31" target="_blank" rel="noopener noreferrer">304 PR · 리뷰 282</a></td>
                     <td data-label="핵심 마일스톤">서울리전 AZ 장애 복구(05), GitHub 이관, 카카오 장애·본인인증 계약 50% 절감</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2023</th>
                     <td data-label="역할">백엔드 파트장</td>
-                    <td data-label="기여 지표" class="num">255 PR · 리뷰 275</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2023-12-01&amp;to=2023-12-31" target="_blank" rel="noopener noreferrer">255 PR · 리뷰 275</a></td>
                     <td data-label="핵심 마일스톤">Copilot·리뷰봇 제안(02), 아동·청소년 서비스 비용 이상 탐지, 3사 일괄 RI</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2024</th>
                     <td data-label="역할">파트장 → 팀장(EM)</td>
-                    <td data-label="기여 지표" class="num">392 PR · 리뷰 606</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2024-12-01&amp;to=2024-12-31" target="_blank" rel="noopener noreferrer">392 PR · 리뷰 606</a></td>
                     <td data-label="핵심 마일스톤">AI 회화·실시간 클래스 WS, B2B 5사, 합병 PG 수수료 분석, <strong>Cursor IDE 조직 전환(08)</strong></td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2025</th>
                     <td data-label="역할">Product 1팀 팀장</td>
-                    <td data-label="기여 지표" class="num">372 PR · 리뷰 778</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2025-12-01&amp;to=2025-12-31" target="_blank" rel="noopener noreferrer">372 PR · 리뷰 778</a></td>
                     <td data-label="핵심 마일스톤">뤼이드 합병 이관 조율(PG·App Store), Valkey·EKS 협업, <strong>AI 자율예산·Claude Max PoC</strong>, <strong>CloudFront 신규 정액제 발굴(12)</strong></td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2026</th>
                     <td data-label="역할">팀장 → Senior IC</td>
-                    <td data-label="기여 지표" class="num">3,441 PR · 리뷰 346<br>(Agentic Dev)</td>
+                    <td data-label="기여 지표" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31" target="_blank" rel="noopener noreferrer">3,441 PR · 리뷰 346<br>(Agentic Dev)</a></td>
                     <td data-label="핵심 마일스톤">CloudFront 정액제 적용(01)·Bitly/Imgix 내재화(비용 사실상 0원 수준)·STT 전환(월 90%+ 예상)·CI runner 비용 개선, InnoDB 교착·OpenAPI·OIDC 보안, AI 사용량 대시보드·리뷰 체계 고도화</td>
                   </tr>
                 </tbody>
@@ -396,7 +396,7 @@
               <span class="deep-title">입사 전 연구·VR·임베디드 개발 경력</span>
               <span class="deep-period">2010 ~ 2019</span>
             </h3>
-            <p class="deep-item-gist">가천대 뇌과학연구원(PSG 포맷 역공학·3D 안구 최적화·8K/7T fMRI·IMU·서버/NAS) · 골프존 NXP(HOTP·VR 자동업데이트) · 서울대 뇌기능영상화연구실</p>
+            <p class="deep-item-gist">가천대 뇌과학연구원(PSG 포맷 역공학·3D 안구 최적화·8K/7T fMRI·IMU) · 골프존 NXP(HOTP·VR 자동업데이트) · 서울대 뇌기능영상화연구실(EEG/생체신호·fMRI·VR·원격 진단 서버)</p>
           </header>
           <div class="deep-body">
             <h4>가천대학교 뇌과학연구원 · 연구원 (전문연구요원) · 2017.11 ~ 2019.12</h4>
@@ -406,7 +406,6 @@
               <li><strong>삼성전자 산학 연구 — 8K 디스플레이 SSVEP·초점조절(Autorefractor) 실험 시스템 (2019.01~12)</strong>: 8K 비압축 자극 생성 파이프라인(<code>MATLAB</code>→PNG→<code>ffmpeg</code> 고화질 인코딩)과 Psychtoolbox 기반 SSVEP 실험을 구축하고, <strong>Plusoptix PowerRef 3 자동굴절계 원격 제어 및 실험 자극 통합 프로그램</strong>을 개발했습니다. (수면/자각몽 추가 실험 패러다임·설문 설계 및 제안서·결과보고서 작성 포함)</li>
               <li><strong>7T fMRI · EEG/EEGLAB 분석 &amp; 실험 제어 SW (2018~2019)</strong>: 국가 R&amp;D 「뇌과학원천기술개발사업(1·2세부)」·「IITP 지능융합연구센터」 공동연구에서 가천대 <strong>7.0T fMRI</strong> 자극 제시·트리거 동기화·MR 호환 입력 장비 실험 환경을 구축하고 데이터를 수집했습니다. 또한 <strong>EEGLAB + Biosig Toolbox</strong> 기반 전처리·PSD/ERSP/ITC·직접 구현 GLM 분석 스크립트, 공간 네비게이션 궤적/속도 분석 파이프라인, 동물실험실 32-bit MATLAB DAQ 연동 및 터치스크린 좌표 오프셋 버그 수정을 수행했습니다.</li>
               <li><strong>고속 IMU(4~8kHz) 센서 수집 시스템 &amp; 실험 장비·로봇 통합 (2018~2019)</strong>: 4~8kHz IMU 신호 저장 및 내/외부 버튼 이벤트 마킹 장치·SW를 구축해 동국대 공동연구팀에 이관하고, 협동로봇(UR3/UR5e 모바일 매니퓰레이터 동적 무게중심 검토)·모션 시뮬레이터·OptiTrack·VPixx(TRACKPixx) 등 실험 장비 연동 및 기술 검증을 맡았습니다.</li>
-              <li><strong>연구실 컴퓨팅 서버·10GbE NAS 인프라 구축 및 운영 (2018~2019)</strong>: 연구실 분석 서버 이전·장애 복구·백업 운영, 10Gbps 직결 연구실 NAS 구축 및 네트워크 드라이브/백신 예외 성능 최적화 가이드 수립, UPS 정전 대응·원격 접속 환경을 총괄 운영했습니다.</li>
             </ul>
 
             <h4>㈜골프존 NXP 개발팀 · 연구원 (전문연구요원) · 2016.08 ~ 2017.09</h4>
@@ -419,9 +418,12 @@
 
             <h4>서울대학교 인지과학협동과정 뇌기능영상화연구실 · 연구원 · 2010.09 ~ 2016.06</h4>
             <ul>
-              <li><strong>삼성전자 산학 연구</strong>: 조명-디스플레이 간 최적 밝기 및 눈부심 모델 개발(2014.05~2015.02), 주변 조명 적응적 HVS Dynamic Range 연구(2015.06~12) — 시각 자극 생성용 Android 프로그램 및 패턴 휘도 계산을 구현했습니다.</li>
-              <li><strong>LG전자 산학 연구</strong>: Smart TV 신규 UX Concept 개발 (2012.08~2013.10)</li>
-              <li><strong>원격 심장기형 진단 시스템 서버단 개발 (2015.04~05)</strong></li>
+              <li><strong>원격 심장기형 진단 시스템(BonCouer) 서버 개발 (2015.04~05)</strong>: Java 기반 서버(<code>javax.mail</code> <code>MultipartStream</code> 멀티파트 파싱)로 모바일 녹음 파일을 자동 수집·MP3(16bit, 8kHz, 48kbps) 변환하고 <strong>+30dB · 50~2,500Hz 대역통과 필터링</strong>을 적용했습니다. 원본·필터본 비교 재생, 다수결 정족수 판정 및 의사 간 편향 방지용 익명 평가 UI를 구현했습니다.</li>
+              <li><strong>EEG·생체신호 계측 장비 연동 &amp; 프로토콜 분석 (2013~2016)</strong>: <strong>니혼코덴(Nihon Kohden) EEG 프로토콜 분석</strong>과 휴대용 계측 셋업(BrainBox 이더넷 박스·NI 보드 연동, 배터리 전원 구성·노트북 환경 이전 검증), <strong>Pulse Oximeter(CMS50E)</strong> 프로토콜 레퍼런스 분석 및 수집 연동(후속 pulse data 기반 HRV/FFT 처리 자문 포함), 건식 전극(Cognionics) 무선 EEG/EOG 장비 기술 검토(커넥터 규격·능동 프리앰프 차폐·외부 전원 노이즈)를 수행했습니다.</li>
+              <li><strong>fMRI 실험 제어 · 양안 분리(Stereo) 디스플레이 · 행동 분석 (2013~2014)</strong>: KAIST fMRI 실험(<code>RTWin</code>/<code>rtinit</code>)에서 <strong>COM 포트 기반 양안 분리 화면 flip 제어</strong>(MRI 싱크·고글·아이트래커·버튼 오동작 방지 연동), Obstacle avoidance 및 7조건 랜덤 블록 숫자 반복(<code>NumRep</code>·demo 모드) 과제 개발과 fMRI 분석을 수행했습니다.</li>
+              <li><strong>VR / HMD · 아이트래커 · 센서/카메라 실험 검토 (2013~2016)</strong>: 보유 HMD(Sony T1·eMagin Z800·Oculus DK2)와 차세대 VR(HTC Vive·Samsung 프로토타입) 비교 및 <strong>SMI 120Hz 아이글래스·Gear VR 모듈</strong> 대안 평가(PC VR vs 모바일 VR 자극 제시 관점), EOG 건식 전극 기반 시선추적 자문, <strong>Kinect 2</strong>(USB 3.0·Windows 8 호환)·고속 MATLAB 웹캠 캡처(10Hz 이상)·열화상/고속 카메라 시험 검토를 담당했습니다.</li>
+              <li><strong>삼성전자 산학 연구 (2014.05~2015.12)</strong>: 조명-디스플레이 간 최적 밝기 및 눈부심 모델 개발(2014.05~2015.02), 주변 조명 적응적 HVS Dynamic Range 연구(2015.06~12) — 시각 자극 생성용 Android 프로그램 및 패턴 휘도 계산을 구현했습니다.</li>
+              <li><strong>LG전자 산학 연구 (2012.08~2013.10) · GeoMC 수면 연구 (2015.05~08)</strong>: LG Smart TV 신규 UX Concept 개발 및 실험 분석·보고서 초안을 작성했고, 숙면용 음성/광원 자극 효과 연구의 실험 자료 정리 및 결과 보고를 지원했습니다.</li>
             </ul>
           </div>
         </article>
