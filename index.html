@@ -6,6 +6,16 @@
   <meta name="color-scheme" content="light dark">
   <title>김선규 (Sunkyue Kim) — Backend / Product Engineer · Senior IC</title>
   <meta name="description" content="김선규(Sunkyue Kim) 이력서 및 상세 경력기술서 — Python/Django 제품 백엔드, MySQL 동시성, AWS/운영 안정화·비용 절감, Agentic Dev">
+  <link rel="canonical" href="https://kimsunk.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="김선규 (Sunkyue Kim)">
+  <meta property="og:title" content="김선규 (Sunkyue Kim) — Backend / Product Engineer · Senior IC">
+  <meta property="og:description" content="김선규(Sunkyue Kim) 이력서 및 상세 경력기술서 — Python/Django 제품 백엔드, MySQL 동시성, AWS/운영 안정화·비용 절감, Agentic Dev">
+  <meta property="og:url" content="https://kimsunk.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="김선규 (Sunkyue Kim) — Backend / Product Engineer · Senior IC">
+  <meta name="twitter:description" content="김선규(Sunkyue Kim) 이력서 및 상세 경력기술서 — Python/Django 제품 백엔드, MySQL 동시성, AWS/운영 안정화·비용 절감, Agentic Dev">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +25,20 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
 
+  <nav class="site-nav" aria-label="페이지 섹션 이동">
+    <div class="site-nav-inner">
+      <a class="site-nav-brand" href="#overview">김선규</a>
+      <ul class="site-nav-links">
+        <li><a href="#highlights">핵심 성과</a></li>
+        <li><a href="#experience">경력</a></li>
+        <li><a href="#deep-dive">상세 경력</a></li>
+        <li><a href="#skills">기술 스택</a></li>
+        <li><a href="#background">학력·수상</a></li>
+      </ul>
+    </div>
+  </nav>
 
   <main id="main-content" class="container">
     <!-- 1. Overview -->
@@ -24,9 +47,14 @@
         <h1 id="hero-title" class="hero-title">
           김선규<span class="en-name">Sunkyue Kim</span>
         </h1>
-        <span class="email-graphic hero-email"><img class="email-img email-img-light" src="contact-light.png" alt="이메일 주소" width="145" height="15" decoding="async" draggable="false"><img class="email-img email-img-dark" src="contact-dark.png" alt="이메일 주소" width="145" height="15" decoding="async" draggable="false"></span>
+        <span class="email-graphic hero-email"><img class="email-img email-img-light" src="contact-light.png" alt="이메일 주소" width="148" height="15" decoding="async" draggable="false"><img class="email-img email-img-dark" src="contact-dark.png" alt="이메일 주소" width="148" height="15" decoding="async" draggable="false"></span>
       </div>
       <p class="hero-role">Backend / Product Engineer · Senior IC</p>
+      <p class="hero-meta">
+        <a class="hero-meta-link" href="https://github.com/kimsunk" target="_blank" rel="noopener noreferrer">github.com/kimsunk</a>
+        <span class="hero-meta-sep" aria-hidden="true">·</span>
+        <span class="hero-meta-hint">PDF 저장: 브라우저 인쇄 (Ctrl/Cmd + P)</span>
+      </p>
 
       <div class="hero-summary">
         <p>
@@ -49,38 +77,38 @@
 
       <ul class="highlight-list">
         <li class="highlight-item">
-          <div class="highlight-title">리얼클래스 2.0 0→1 백엔드 · 수리적 제품 설계</div>
-            <p class="highlight-desc">
-              4개 영어 서비스를 통합한 리얼클래스 2.0(865시간 영상 멀티 DRM·인코딩) 백엔드 단독 설계·런칭, <strong>행운장학금 5분 단위 288구간 경험적 CDF 추첨 재설계</strong>, 장기 장학금 환급 수리 모델링(월 추가 기대비용 약 78% 절감), B2B 5사·AI 회화/스피킹, 리얼라이브 홈 개편(정주행 +23%, 클릭→시청 전환 75%).
-            </p>
+          <div class="highlight-title"><a class="highlight-link" href="#deep-product">리얼클래스 2.0 0→1 백엔드 · 수리적 제품 설계</a></div>
+          <p class="highlight-desc">
+            4개 영어 서비스를 통합한 리얼클래스 2.0(865시간 영상 멀티 DRM·인코딩) 백엔드 단독 설계·런칭, <strong>행운장학금 5분 단위 288구간 경험적 CDF 추첨 재설계</strong>, 장기 장학금 환급 수리 모델링(월 추가 기대비용 약 78% 절감), B2B 5사·AI 회화/스피킹, 리얼라이브 홈 개편(정주행 +23%, 클릭→시청 전환 75%).
+          </p>
         </li>
 
         <li class="highlight-item">
-          <div class="highlight-title">비용 이상 탐지 · 클라우드 과금/솔루션 경제성 최적화 (FinOps)</div>
-            <p class="highlight-desc">
-              주니어 Aurora I/O 이상 탐지(I/O 99.0%·Lambda 호출당 94.5%·ECR 98.8% 절감), CloudFront 신규 정액제 선제 발굴(적용 시 월 75%+ 절감), Bitly 구매·자체개발 경제성 분석(6,236개 호환·계약 만료 후 연 99% 절감 예상), 실시간 STT 전환(전환 후 월 85% 절감 예상), AWS RI 약정 리스크 분산 투자, Sentry 관측 품질 유지·~60% 절감.
-            </p>
+          <div class="highlight-title"><a class="highlight-link" href="#deep-cost">비용 이상 탐지 · 클라우드 과금/솔루션 경제성 최적화 (FinOps)</a></div>
+          <p class="highlight-desc">
+            주니어 Aurora I/O 이상 탐지(I/O 99.0%·Lambda 호출당 94.5%·ECR 98.8% 절감), CloudFront 신규 정액제 선제 발굴(적용 시 월 75%+ 절감), Bitly 구매·자체개발 경제성 분석(6,236개 호환·계약 만료 후 연 99% 절감 예상), 실시간 STT 전환(전환 후 월 85% 절감 예상), AWS RI 약정 리스크 분산 투자, Sentry 관측 품질 유지·~60% 절감.
+          </p>
         </li>
 
         <li class="highlight-item">
-          <div class="highlight-title">장애 복구 · 동시성 해결 · 보안 거버넌스</div>
-            <p class="highlight-desc">
-              AWS 서울 리전 AZ 장애 복구(영향 대상 1% 미만 정밀 식별), 트래픽 폭주/결제 우회 복구, MySQL InnoDB S/X Lock 교착 해결·Celery Beat 분산 리더 선출, EKS 안정화 협업, 전사 AWS IAM MFA 강제(2021)·OpenAPI 595개 차단·정적 AWS 키 OIDC 전환.
-            </p>
+          <div class="highlight-title"><a class="highlight-link" href="#deep-reliability">장애 복구 · 동시성 해결 · 보안 거버넌스</a></div>
+          <p class="highlight-desc">
+            AWS 서울 리전 AZ 장애 복구(영향 대상 1% 미만 정밀 식별), 트래픽 폭주/결제 우회 복구, MySQL InnoDB S/X Lock 교착 해결·Celery Beat 분산 리더 선출, EKS 안정화 협업, 전사 AWS IAM MFA 강제(2021)·OpenAPI 595개 차단·정적 AWS 키 OIDC 전환.
+          </p>
         </li>
 
         <li class="highlight-item">
-          <div class="highlight-title">공통 Django 기반 &amp; 백오피스 플랫폼 (QMS/Nexus)</div>
-            <p class="highlight-desc">
-              사내 공통 Django 라이브러리 구축(소프트 삭제·듀얼 JWT·권한/유저 캐시·서비스 간 통신), 분산된 QMS 3개 저장소 단일화, 환급·추첨·멀티앱 계정/약관 통합. (결제·재무 정산은 팀 내 전담 동료들이 주력 개발, 본인은 코드리뷰·합병 PG 수수료 구조 비교 분석·이관 조율·일부 정합성 보완 지원)
-            </p>
+          <div class="highlight-title"><a class="highlight-link" href="#deep-platform">공통 Django 기반 &amp; 백오피스 플랫폼 (QMS/Nexus)</a></div>
+          <p class="highlight-desc">
+            사내 공통 Django 라이브러리 구축(소프트 삭제·듀얼 JWT·권한/유저 캐시·서비스 간 통신), 분산된 QMS 3개 저장소 단일화, 환급·추첨·멀티앱 계정/약관 통합. (결제·재무 정산은 팀 내 전담 동료들이 주력 개발, 본인은 코드리뷰·합병 PG 수수료 구조 비교 분석·이관 조율·일부 정합성 보완 지원)
+          </p>
         </li>
 
         <li class="highlight-item">
-          <div class="highlight-title">조직 리딩 · AI 개발 전환 의사결정 &amp; 입사 전 경력</div>
-            <p class="highlight-desc">
-              백엔드 파트장(키즈유니버스 BE 겸직)·개발 1팀 팀장(12+명)·누적 코드리뷰 2,411건(2020~26). 조직 병목 발굴 기반 사내 AI 전환(2023 Copilot/리뷰봇 → 2024 Cursor → 2025 자율 예산 정책 → 2026 사용량 대시보드·전체 코드베이스 AI 리뷰 체계)을 주도했고, Agentic Dev 협업 확장 및 입사 전 VR·뇌과학 개발 경력을 보유했습니다.
-            </p>
+          <div class="highlight-title"><a class="highlight-link" href="#deep-leadership">조직 리딩 · AI 개발 전환 의사결정 &amp; 입사 전 경력</a></div>
+          <p class="highlight-desc">
+            백엔드 파트장(키즈유니버스 BE 겸직)·개발 1팀 팀장(12+명)·누적 코드리뷰 2,411건(2020~26). 조직 병목 발굴 기반 사내 AI 전환(2023 Copilot/리뷰봇 → 2024 Cursor → 2025 자율 예산 정책 → 2026 사용량 대시보드·전체 코드베이스 AI 리뷰 체계)을 주도했고, Agentic Dev 협업 확장 및 입사 전 VR·뇌과학 개발 경력을 보유했습니다.
+          </p>
         </li>
       </ul>
     </section>
@@ -104,7 +132,7 @@
               <span class="role-date">2026.05 ~ 현재</span>
               <div class="role-name">
                 <strong>Senior Software Engineer (Senior IC)</strong>
-                <span class="role-scope">팀장직 이양 후 실무 중심 전환 (소크라 튜터팀 · 소크라AI/베스트웨이팀 · 시스템팀 겸임 지원)</span>
+                <span class="role-scope">팀장직 이양 후 실무 중심 전환 (제품·플랫폼·시스템팀 겸임 지원)</span>
               </div>
             </li>
             <li class="role-step">
@@ -160,8 +188,22 @@
     <!-- 4. Detailed Experience -->
     <section id="deep-dive" aria-labelledby="deep-heading">
       <h2 id="deep-heading">
-          <span class="section-kicker">03</span>상세 경력기술서
-        </h2>
+        <span class="section-kicker">03</span>상세 경력기술서
+      </h2>
+
+      <nav class="deep-toc" aria-label="상세 경력기술서 목차">
+        <ol class="deep-toc-list">
+          <li><a class="deep-toc-link" href="#deep-product"><span class="deep-toc-num">01</span>제품 백엔드 · 수리적 설계</a></li>
+          <li><a class="deep-toc-link" href="#deep-cost"><span class="deep-toc-num">02</span>비용 이상 탐지 · FinOps</a></li>
+          <li><a class="deep-toc-link" href="#deep-platform"><span class="deep-toc-num">03</span>공통 Django · QMS/Nexus</a></li>
+          <li><a class="deep-toc-link" href="#deep-reliability"><span class="deep-toc-num">04</span>동시성 · 장애복구 · 스케줄링</a></li>
+          <li><a class="deep-toc-link" href="#deep-security"><span class="deep-toc-num">05</span>보안 거버넌스 · 자격증명</a></li>
+          <li><a class="deep-toc-link" href="#deep-leadership"><span class="deep-toc-num">06</span>리딩 · AI 전환 · 연대기</a></li>
+          <li><a class="deep-toc-link" href="#deep-agentic"><span class="deep-toc-num">07</span>Agentic Dev 확장 영역</a></li>
+          <li><a class="deep-toc-link" href="#deep-prior"><span class="deep-toc-num">08</span>입사 전 연구 · VR 개발</a></li>
+          <li><a class="deep-toc-link" href="#deep-personal"><span class="deep-toc-num">09</span>개인 프로젝트</a></li>
+        </ol>
+      </nav>
 
       <div id="deep-dive-list" class="deep-list">
         <!-- 01 Product Backend & Mathematical Product Design -->
@@ -186,7 +228,7 @@
 
             <h4>수리적 제품 설계 · 데이터 모델링 (2023)</h4>
             <ul>
-              <li><strong>사용자 행동 데이터 기반 행운장학금 추첨 확률 모델 재설계 (2023.12, PR #438)</strong>: 균등한 시간 분포로 당첨 시점을 배정하는 기존 추첨 로직이 시간대별 실제 응모량 차이 때문에 사용자별 당첨 기회의 편차를 유발할 수 있음을 파악했습니다. 기존 누적 응모 이력을 <strong>5분 단위 288개 구간</strong>으로 분할해 시간대별 응모량에 비례하는 <strong>경험적 누적분포함수(CDF, <code>daily_draw_cdf.json</code>)</strong>를 구성하고 추첨 알고리즘을 재설계했으며, 적용 후 실제 분포와 기대값의 일치 여부 검증까지 연계했습니다.</li>
+              <li><strong>사용자 행동 데이터 기반 행운장학금 추첨 확률 모델 재설계 (2023.12)</strong>: 균등한 시간 분포로 당첨 시점을 배정하는 기존 추첨 로직이 시간대별 실제 응모량 차이 때문에 사용자별 당첨 기회의 편차를 유발할 수 있음을 파악했습니다. 기존 누적 응모 이력을 <strong>5분 단위 288개 구간</strong>으로 분할해 시간대별 응모량에 비례하는 <strong>경험적 누적분포함수(CDF)</strong>를 구성하고 추첨 알고리즘을 재설계했으며, 적용 후 실제 분포와 기대값의 일치 여부 검증까지 연계했습니다.</li>
               <li><strong>장기 장학금 환급 수리 모델링 &amp; 학습 정제·코호트 분석 (2023)</strong>: 42개월 장기 장학금 상품의 환급 구조를 수리적으로 재설계해 월 추가 기대비용을 <strong>약 78% 절감</strong>했고, 클래스 학습 테스트 역대 정답률 분석으로 불량 문항 <strong>1,156개 문장</strong>을 필터링했습니다. 또한 전 라인업 구매월별 학습 생존 코호트·IR 지표 SQL 모델링과 반복 운영 추출의 <strong>Redash 대시보드 자동화</strong>를 주도했습니다.</li>
             </ul>
 
@@ -219,7 +261,7 @@
             <h4>문제 발굴 · 경제성 판단 핵심 사례</h4>
             <ul>
               <li><strong>비용 이상 탐지 기반 애플리케이션·인프라 최적화 (2023.08~11)</strong>: 주니어 서비스의 Aurora I/O 비용이 반년 전 대비 수십 배 수준으로 급증한 이상 징후를 선제 발견했습니다. DB 로그를 추적해 10~15분마다 반복되는 고비용 쿼리를 특정하고, 대용량 JSON 컬럼 테이블의 인덱스·조회 구조 개선, 불필요하게 길게 실행되던 Lambda 로직 수정, EC2 적정 사양 산정 및 구형 ECR 이미지 정리를 추진했습니다. 그 결과 2023.06~08 대비 09~11 월평균 기준 <strong>Aurora I/O 99.0%</strong>, <strong>Lambda 96.8%</strong>(호출당 평균 컴퓨팅 사용량 114.55→6.25 GB·초, <strong>약 94.5% 감소</strong>), <strong>ECR 98.8%</strong>, <strong>EC2 45.9%</strong>를 절감했습니다. <em>(사용량 변화·팀 공동 개선 포함)</em></li>
-              <li><strong>AWS 신규 요금제 발굴 및 CDN 비용 구조 전환 (2025.12~2026.01)</strong>: AWS가 CloudFront 신규 Business 정액 요금제를 출시한 지 약 한 달 반 만에 이를 선제 발굴하고, 전체 CDN 비용의 80~90%가 집중된 단일 배포(월 ~44TB)를 최적화 대상으로 선정했습니다. 기존 리셀러 계약 단가와 기술 선행 조건(OAI→OAC 전환, Lambda@Edge→CF Functions 대체)을 검증해 2026.01.07 적용을 완료했으며, 적용 시점 기준 해당 배포의 월 CDN 비용을 <strong>75%+ 절감</strong>했습니다.</li>
+              <li><strong>AWS 신규 요금제 발굴 및 CDN 비용 구조 전환 (2025.12~2026.01)</strong>: AWS가 CloudFront 신규 Business 정액 요금제를 출시한 지 약 한 달 반 만에 이를 선제 발굴하고, 전체 CDN 비용 대부분이 집중된 주력 배포(월 수십 TB)를 최적화 대상으로 선정했습니다. 기존 리셀러 계약 단가와 기술 선행 조건(OAI→OAC 전환, Lambda@Edge→CF Functions 대체)을 검증해 2026.01.07 적용을 완료했으며, 적용 시점 기준 해당 배포의 월 CDN 비용을 <strong>75%+ 절감</strong>했습니다.</li>
               <li><strong>단축 URL 서비스의 구매·자체 개발 경제성 판단 및 내재화 (2025~2026)</strong>: 도메인별 외부 Bitly 구독으로 발생하는 반복 비용을 발견하고 Enterprise 계약 협상과 자체 구축 대안을 비교했습니다. 협상안의 경제성이 부족함을 판단해 중단한 뒤 API Gateway·Lambda·CloudFront Functions·KVS 요청량별 원가를 산출했고, CloudFront KVS + 사내 TMS/Nexus 서버리스 구조를 설계해 <strong>기존 단축주소 6,236개의 호환성을 보존</strong>한 채 자체 전환을 완료했습니다. <strong>기존 구독 만료 후 연간 운영비 약 99% 절감이 예상</strong>됩니다.</li>
               <li><strong>AWS RI/SP 약정 위험·수명주기 기반 투자 의사결정 (2021, 2023)</strong>: 단순 일괄 할인이 아니라 EC2 117대와 RDS·Redis 인스턴스 패밀리별 잔존 수명주기, 선납금 부담, 아키텍처 변경 시 약정 위험을 함께 고려해 3년/1년 RI와 Savings Plan 조합을 설계했고, 2023년에는 커버리지 누수 분석과 RDS Graviton 최초 제안을 바탕으로 재무팀과 협업해 Redis(6)·RDS(8)·EC2(7) RI 직접 일괄 계약을 실행했습니다.</li>
               <li><strong>관측 품질 유지 기반 Sentry 과금 구조 개선 (2021, 2026)</strong>: 장애 감지 품질을 유지하면서 노이즈성 에러 이벤트 80%+를 정리(2021)하고, 조직 통합·과다 리플레이(100% 설정) 정상화·트레이스 샘플링 조정을 통해 구독 비용을 <strong>~60% 절감</strong>했습니다.</li>
@@ -268,13 +310,13 @@
                   </tr>
                   <tr>
                     <th scope="row">CloudFront 정액제 발굴 (2025.12~26.01)</th>
-                    <td data-label="구현 및 최적화 내용">신규 Business 정액제 선제 발굴 후 전체 CDN 비용 80~90%가 집중된 배포(월 ~44TB)의 OAI→OAC 전환·Lambda@Edge 대체·정액제 전환 완료(2026.01.07)</td>
+                    <td data-label="구현 및 최적화 내용">신규 Business 정액제 선제 발굴 후 전체 CDN 비용 대부분이 집중된 주력 배포(월 수십 TB)의 OAI→OAC 전환·Lambda@Edge 대체·정액제 전환 완료(2026.01.07)</td>
                     <td data-label="절감 효과 / 구분">적용 시점 기준 해당 배포 월 <strong>75%+ 절감</strong></td>
                   </tr>
                   <tr>
                     <th scope="row">이미지 CDN 자체 경로 전환 (2026)</th>
                     <td data-label="구현 및 최적화 내용">Imgix 의존성 제거를 위해 Cold start를 줄인 <strong>Rust Lambda + CloudFront OAC</strong> 자체 리사이징 경로 구축 및 전환 완료 <em>(Agentic Dev)</em></td>
-                    <td data-label="절감 효과 / 구분">자체 경로 전환 완료 · <strong>구독 하향 예약(2027.01 적용 예정)</strong></td>
+                    <td data-label="절감 효과 / 구분">자체 경로 전환 완료 · <strong>기존 구독 하향 예약 완료</strong></td>
                   </tr>
                   <tr>
                     <th scope="row">단축 URL 경제성 분석·내재화 (2025~26)</th>
@@ -312,7 +354,7 @@
             <ul>
               <li><strong>전사 공통 Django 라이브러리 구축 (2021~)</strong>: <code>deleted_at</code> 소프트 삭제와 MySQL DB Trigger 자동 제약조건 검사기, API 버저닝 프레임워크, 서비스/어드민 듀얼 JWT 인증, 요청 단위 권한 캐싱, Redis 유저 캐싱, 서비스 간 통신 매니저를 구축해 6년간 여러 백엔드 서비스가 공유하는 표준 기반으로 활용했습니다.</li>
               <li><strong>QMS 3개 저장소 단일화 &amp; 도메인 정리 (2022, 2024)</strong>: 분산 관리되던 어드민·DB·커머스 저장소 3개를 하나로 통합해 배포·스키마 정합성 비용을 낮췄고, 5개 핵심 도메인을 DDD 경계에 맞춰 재정리했습니다.</li>
-              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 하이픈 API 기반 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링 및 <strong>5분 단위 288개 구간 경험적 CDF 확률 분포 재설계(2023.12, PR #438)</strong>를 수행했습니다.</li>
+              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 하이픈 API 기반 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링 및 <strong>5분 단위 288개 구간 경험적 CDF 확률 분포 재설계(2023.12, <a class="inline-link" href="#deep-product">01 항목 참고</a>)</strong>를 수행했습니다.</li>
               <li><strong>멀티앱 계정·약관 통합 (2026.09)</strong>: 일본 소프트런칭(2026.10)에 맞춰 legacy/v2/v3 가입 통합, 앱별 Apple/LINE 소셜 자격증명 수명주기 관리, 메타데이터 기반 약관 정책, <strong>동의 전이 기반 게스트 승계</strong>, 서비스 철회/전체 탈퇴 분리를 구현했습니다.</li>
               <li><strong>104개 레거시 테이블 마이그레이션 편입 (2026)</strong>: 수동/레거시 DDL로 관리되던 104개 QMS 테이블을 Django 마이그레이션 이력으로 정식 편입하고 LIVE 스키마와 정렬했습니다. <em>(대규모 보일러플레이트 생성·검증에 Agentic Dev 병행)</em></li>
             </ul>
@@ -320,7 +362,7 @@
             <h4>결제·재무 정산 영역 (리뷰·이관 조율·정합성 보완 지원)</h4>
             <ul>
               <li><strong>역할 범위</strong>: PG·해외결제·인앱결제 및 재무 정산(FMS) 도메인은 팀 내 전담 백엔드 동료들이 주력으로 설계·개발했습니다.</li>
-              <li><strong>기여 내용</strong>: 본인은 파트장·팀장으로서 QMS/FMS 저장소 코드리뷰(QMS 누적 936건)·아키텍처 검토를 맡았고, 2024.10 합병 PG 통합 시 <strong>장기 할부 결제 비중(65~68%) 기반 PG사(중계형 vs 직연동) 수수료 구조 비교 분석</strong>을 주도해 의사결정 근거를 제공했습니다. 2025년 합병 시 PG/App Store/푸시 인증서 이관 조율과 FastAPI 기반 재무 정산 v2 초기에 DMS 마이그레이션·일부 정합성 로직을 지원했으며, 운영 중 확인된 포인트 잔액 역정규화(<code>remaining_amount</code> dual-write→청크 백필) 무중단 전환, 분납 후처리 누락의 멱등 복구, 결제 조회 N+1 개선 등 일부 정합성·성능 보완 작업에 참여했습니다.</li>
+              <li><strong>기여 내용</strong>: 본인은 파트장·팀장으로서 QMS/FMS 저장소 코드리뷰(QMS 누적 936건)·아키텍처 검토를 맡았고, 2024.10 합병 PG 통합 시 <strong>높은 장기 할부 결제 비중을 고려한 PG사(중계형 vs 직연동) 수수료 구조 비교 분석</strong>을 주도해 의사결정 근거를 제공했습니다. 2025년 합병 시 PG/App Store/푸시 인증서 이관 조율과 FastAPI 기반 재무 정산 v2 초기에 DMS 마이그레이션·일부 정합성 로직을 지원했으며, 운영 중 확인된 포인트 잔액 역정규화(<code>remaining_amount</code> dual-write→청크 백필) 무중단 전환, 분납 후처리 누락의 멱등 복구, 결제 조회 N+1 개선 등 일부 정합성·성능 보완 작업에 참여했습니다.</li>
             </ul>
           </div>
         </article>
@@ -337,7 +379,7 @@
           </header>
           <div class="deep-body">
             <ul>
-              <li><strong>AWS 서울 리전 전력 손실 대규모 AZ 장애 복구 (2022.05)</strong>: 서울 리전(<code>ap-northeast-2</code>) 장애 시 일일 백업 DB 기반 긴급 복구 후, 유실 구간의 가입·결제·실시간 학습 로그를 전수 대조해 수만 명 규모 활성 유료 이용자 중 <strong>실제 영향 대상 약 400명(1% 미만)</strong>을 정밀 식별하고 당일 챌린지 면제·데이터 보정을 완료했습니다.</li>
+              <li><strong>AWS 서울 리전 전력 손실 대규모 AZ 장애 복구 (2022.05)</strong>: 서울 리전(<code>ap-northeast-2</code>) 장애 시 일일 백업 DB 기반 긴급 복구 후, 유실 구간의 가입·결제·실시간 학습 로그를 전수 대조해 수만 명 규모 활성 유료 이용자 중 <strong>실제 영향 대상 수백 명(1% 미만)</strong>을 정밀 식별하고 당일 챌린지 면제·데이터 보정을 완료했습니다.</li>
               <li><strong>고트래픽·외부 장애 복구 &amp; 부하 검증 (2020 ~ 2024)</strong>: 초당 1,000건(<code>1,000 RPS</code>) 스트레스 테스트(2020.04)와 <strong>Locust</strong> 부하 테스트 체계(2021.02)를 구축했고, 프로모션 트래픽 폭주 시 웹/API 16대 스케일아웃 후 Next.js WebP 무캐싱 병목을 규명해 CloudFront 캐싱으로 해소했습니다(2021.02). 그 외에도 iOS FairPlay 장애 32분 복구(2022.02), 카카오 데이터센터 화재 장애 영향 분석·선공지(2022.10), 결제 API 장애 시 <strong>CloudFront 우회 엔드포인트 즉석 구축 복구</strong>(2023.01), RDS 4,113초 슬로우 쿼리 읽기 복제본 격리(2021.08), 좀비 커넥션 정리를 통한 스토리지 40GB 회수(2020.12), Redis TTL 누락 선제 탐지(2020.05), 자정 배치 OOM·정각 캐시 스파이크 규명을 수행했습니다.</li>
               <li><strong>MySQL InnoDB 교착 근본 해결 (2026.07~09)</strong>: Django 기본 <code>save()</code>가 값이 변경되지 않은 FK 컬럼까지 UPDATE하면서 부모 테이블 Shared Lock(S)과 Exclusive Lock(X)이 충돌하던 원인을 규명했습니다. <code>update_fields</code> 최소 갱신, 대화/프로필 단위 행 락 범위 축소, 외부 I/O 구간의 락 분리, 비동기 쓰기 직렬화로 교착을 제거했고, 서비스 통합 이관 시 발생한 6종 이상의 인덱스 구간 잠금 교착도 함께 해소했습니다.</li>
               <li><strong>분산 스케줄링 &amp; APScheduler 제거</strong>: MySQL 기반 <strong>Celery Beat 분산 리더 선출기</strong>와 <strong>Redis 장애 시 로컬 캐시 폴백</strong>을 구현하고, 운영 중이던 24개 예약 작업을 Celery로 이관해 APScheduler 의존을 제거했습니다. (이전에는 오토스케일 축소 시 배치가 끊기는 문제를 AWS ASG Instance Protection 훅과 Celery graceful drain으로 방어했습니다.)</li>
@@ -382,11 +424,11 @@
           <div class="deep-body">
             <h4>사내 AI 전환 의사결정 · 예산 정책 및 리뷰 체계 고도화 (2023 ~ 2026)</h4>
             <ul>
-              <li><strong>개발 생산성 병목 조기 발굴 — Copilot·자동 리뷰봇 도입 제안 (2023.02)</strong>: 코드 리뷰 지연과 반복 코드 작성 병목을 먼저 짚어 Django 특화 자동 PR 리뷰 봇(<code>Code Review Doctor</code>) 및 Pn/Dn 리뷰 룰을 도입하고 <strong>GitHub Copilot 개발팀 전원 도입을 최초 제안</strong>했습니다. 이후 2024.01 FE/BE 전원 도입과 Whisper/GPT-4 PoC, GPT-4o 출시 당일 기술·단가 분석으로 이어졌습니다.</li>
+              <li><strong>개발 생산성 병목 조기 발굴 — Copilot·자동 리뷰봇 도입 제안 (2023.02)</strong>: 코드 리뷰 지연과 반복 코드 작성 병목을 먼저 짚어 Django 특화 자동 PR 리뷰 봇 및 Pn/Dn 리뷰 룰을 도입하고 <strong>GitHub Copilot 개발팀 전원 도입을 최초 제안</strong>했습니다. 이후 2024.01 FE/BE 전원 도입과 Whisper/GPT-4 PoC, GPT-4o 출시 당일 기술·단가 분석으로 이어졌습니다.</li>
               <li><strong>신규 도구 실효성 판단 및 조직 전환 — Cursor IDE 도입 주도 (2024.08~09)</strong>: 기존 자동완성 도구의 한계와 Cursor의 멀티파일 편집 실효성을 평가해 요금제(Pro vs Business) 비교·마이그레이션 가이드를 수립했고, PyCharm 유지 1인을 제외한 개발팀 사실상 전원 전환을 주도했습니다.</li>
               <li><strong>기존 예산 한계 돌파 &amp; 자율 선택 정책 설계 (2025.07~09)</strong>: 요금제 개편 이후 기존 개발 도구 예산만으로는 실무 병목이 풀리지 않음을 경영진·피플실에 근거로 제시해 AI 추가 예산 PoC(Claude Max 5x 포함) 승인을 이끌었고, 도구 통일 대신 개발자별 업무 특성에 맞춘 <strong>예산 기반 자율 선택 정책</strong>을 최초 제안·정착시켰습니다.</li>
               <li><strong>실사용 데이터 기반 사용량 관측 &amp; Max 20x 확대·리밸런싱 (2025.12~2026.12)</strong>: 실사용 병목과 ROI를 근거로 고사용량 인원 1인 1계정 Max 20x 합의(주간 소진량 50% 초과 기준)를 도출하는 한편, 실시간 AI 사용량 관측 대시보드(FastAPI + PostgreSQL + Next.js + SSE)를 구축해 유휴 구독(Cursor·Copilot 정리) 회수와 비용 배분·API 크레딧 상계를 직접 운영했습니다.</li>
-              <li><strong>diff-only 리뷰 한계 극복 — 전체 코드베이스 AI 리뷰·컨벤션 체계 개선 (2026)</strong>: diff만 보는 기존 리뷰봇의 구조적 한계를 발견해 전체 코드베이스를 읽는 Claude Code 기반 자동 리뷰(PR 오픈 시 자동 + 수동 full review)로 백엔드 저장소 일괄 전환을 결정했습니다. 프롬프트 파편화를 막기 위한 <strong>최소 부트로더 + 중앙 공통 스킬/컨벤션 참조 + 저장소별 규칙 오버라이드</strong>, 린터 스타일 <strong>단조 증가 규칙 코드(<code>PERF0001</code>)</strong>, 기계 판별 지침의 Ruff 린터 이관, 비개발자 친화 릴리즈 요약 방향을 제시·리뷰하고, CI 전용 계정·OAuth 자동 폴백·<code>bubblewrap</code> 샌드박스 러너 인프라를 지원했습니다. <em>(공통 스킬 마켓플레이스·<code>manage-conventions</code>·<code>AGENTS.md</code> 실구현은 백엔드 동료들이 주력 담당)</em></li>
+              <li><strong>diff-only 리뷰 한계 극복 — 전체 코드베이스 AI 리뷰·컨벤션 체계 개선 (2026)</strong>: diff만 보는 기존 리뷰봇의 구조적 한계를 발견해 전체 코드베이스를 읽는 Claude Code 기반 자동 리뷰(PR 오픈 시 자동 + 수동 full review)로 백엔드 저장소 일괄 전환을 결정했습니다. 프롬프트 파편화를 막기 위한 <strong>최소 부트로더 + 중앙 공통 스킬/컨벤션 참조 + 저장소별 규칙 오버라이드</strong>, 린터 스타일 <strong>단조 증가 규칙 코드(예: <code>PERF0001</code>)</strong>, 기계 판별 지침의 Ruff 린터 이관, 비개발자 친화 릴리즈 요약 방향을 제시·리뷰하고, CI 전용 계정·OAuth 자동 폴백·<code>bubblewrap</code> 샌드박스 러너 인프라를 지원했습니다. <em>(공통 스킬 마켓플레이스·<code>manage-conventions</code>·<code>AGENTS.md</code> 실구현은 백엔드 동료들이 주력 담당)</em></li>
             </ul>
 
             <h4>조직·코드리뷰 리딩 · 산학협력 &amp; Senior IC 전환</h4>
@@ -473,9 +515,9 @@
             <ul>
               <li><strong>웹 프론트엔드 (Next.js / React / TypeScript)</strong>: TM 비회원 링크 결제 웹 플로우, 리얼라이브 홈/다시보기 개편, 학습 로그 FIFO 큐와 오프라인 복구·다중 탭 세션 보호, 플레이어 HEVC→AVC 자동 복구 및 구간 반복 제어, 첫 로그인 JS 번들 축소, 어드민 공통 URL-history 조회 컴포넌트를 구현·출시했습니다.</li>
               <li><strong>Android 태블릿 · 키오스크 앱 (Kotlin)</strong>: 태블릿 학습 앱의 Gradle 9.4 / AGP 9.2 / Kotlin 2.1 / KSP 빌드 체인 현대화와 레거시 로그인·미사용 SDK 대규모 정리, 토큰 선제 갱신, Knox 릴리즈 APK 8종 구성을 진행했습니다. 키오스크 제어 앱에서는 키보드 연결/재연결, Bluetooth 페어링, Android 16 권한 대응을 구현하고 단위 테스트 <strong>브랜치 커버리지 92%+</strong>로 검증했습니다.</li>
-              <li><strong>전사 Reusable CI/CD · ChatOps 배포 (IDP)</strong>: Elastic Beanstalk 수동 배포를 GitHub Actions + ARM64 self-hosted runner 기반 ChatOps(<code>/deploy</code>) 및 Vercel 동시 릴리즈 파이프라인으로 전환해 저장소당 중복 CI YAML을 대폭 줄였습니다. OCI Provenance/SBOM 검증, SHA-pinned Actions 검사, 의존성 3일 유예 정책, Notion 릴리즈 노트↔GitHub 마일스톤 자동 정합화, AI PR 자동 리뷰 워크플로우(<code>06</code> 항목 참고)를 포함했습니다.</li>
+              <li><strong>전사 Reusable CI/CD · ChatOps 배포 (IDP)</strong>: Elastic Beanstalk 수동 배포를 GitHub Actions + ARM64 self-hosted runner 기반 ChatOps(<code>/deploy</code>) 및 Vercel 동시 릴리즈 파이프라인으로 전환해 저장소당 중복 CI YAML을 대폭 줄였습니다. OCI Provenance/SBOM 검증, SHA-pinned Actions 검사, 의존성 3일 유예 정책, Notion 릴리즈 노트↔GitHub 마일스톤 자동 정합화, AI PR 자동 리뷰 워크플로우(<a class="inline-link" href="#deep-leadership">06 항목 참고</a>)를 포함했습니다.</li>
               <li><strong>사내 AI 사용량·비용 대시보드 (2026.08~12)</strong>: FastAPI + PostgreSQL + Alembic + Next.js/React + SSE 기반 사내 Claude/Codex 공용 계정 사용량·비용 실시간 관측 도구를 구축했습니다. Async DB 세션 task 단위 격리, MVCC 증분 캐시 및 압축 스냅샷, 토큰 만료 예측 차트를 구현했습니다.</li>
-              <li><strong>Rust Lambda 이미지 CDN &amp; 레거시 서비스 정리</strong>: Cold start를 줄인 Rust Lambda + CloudFront OAC 리사이징 엔드포인트를 구현해 자체 이미지 처리 경로로 전환했고(기존 Imgix 구독은 2027.01 하향 적용 예정), 레거시 4개 서비스(리얼클래스 클래식·슈퍼팬·브릿잉글리쉬·닥터뮤지) 종료에 맞춰 법적 보존 대상 이력을 Nexus 읽기 전용 테이블로 이관했습니다.</li>
+              <li><strong>Rust Lambda 이미지 CDN &amp; 레거시 서비스 정리</strong>: Cold start를 줄인 Rust Lambda + CloudFront OAC 리사이징 엔드포인트를 구현해 자체 이미지 처리 경로로 전환했고(기존 Imgix 구독은 하향 적용 예약 완료), 레거시 4개 서비스(리얼클래스 클래식·슈퍼팬·브릿잉글리쉬·닥터뮤지) 종료에 맞춰 법적 보존 대상 이력을 Nexus 읽기 전용 테이블로 이관했습니다.</li>
             </ul>
           </div>
         </article>
@@ -498,7 +540,7 @@
               <li><strong>삼성전자 산학 연구 — 8K 디스플레이 SSVEP·초점조절(Autorefractor) 실험 시스템 (2019.01~12)</strong>: 8K 비압축 자극 생성 파이프라인(<code>MATLAB</code>→PNG→<code>ffmpeg</code> 고화질 인코딩)과 Psychtoolbox 기반 SSVEP 실험을 구축하고, <strong>Plusoptix PowerRef 3 자동굴절계 원격 제어 및 실험 자극 통합 프로그램</strong>을 개발했습니다. (수면/자각몽 추가 실험 패러다임·설문 설계 및 제안서·결과보고서 작성 포함)</li>
               <li><strong>7T fMRI · EEG/EEGLAB 분석 &amp; 실험 제어 SW (2018~2019)</strong>: 국가 R&amp;D 「뇌과학원천기술개발사업(1·2세부)」·「IITP 지능융합연구센터」 공동연구에서 가천대 <strong>7.0T fMRI</strong> 자극 제시·트리거 동기화·MR 호환 입력 장비 실험 환경을 구축하고 데이터를 수집했습니다. 또한 <strong>EEGLAB + Biosig Toolbox</strong> 기반 전처리·PSD/ERSP/ITC·직접 구현 GLM 분석 스크립트, 공간 네비게이션 궤적/속도 분석 파이프라인, 동물실험실 32-bit MATLAB DAQ 연동 및 터치스크린 좌표 오프셋 버그 수정을 수행했습니다.</li>
               <li><strong>고속 IMU(4~8kHz) 센서 수집 시스템 &amp; 실험 장비·로봇 통합 (2018~2019)</strong>: 4~8kHz IMU 신호 저장 및 내/외부 버튼 이벤트 마킹 장치·SW를 구축해 동국대 공동연구팀에 이관하고, 협동로봇(UR3/UR5e 모바일 매니퓰레이터 동적 무게중심 검토)·모션 시뮬레이터·OptiTrack·VPixx(TRACKPixx) 등 실험 장비 연동 및 기술 검증을 맡았습니다.</li>
-              <li><strong>연구실 컴퓨팅 서버·10GbE NAS 인프라 구축 및 운영 (2018~2019)</strong>: 분석 서버(<code>Wiener</code>) 이전·장애 복구·백업 운영, 10Gbps 직결 연구실 NAS 구축 및 네트워크 드라이브/백신 예외 성능 최적화 가이드 수립, UPS 정전 대응·원격 접속 환경을 총괄 운영했습니다.</li>
+              <li><strong>연구실 컴퓨팅 서버·10GbE NAS 인프라 구축 및 운영 (2018~2019)</strong>: 연구실 분석 서버 이전·장애 복구·백업 운영, 10Gbps 직결 연구실 NAS 구축 및 네트워크 드라이브/백신 예외 성능 최적화 가이드 수립, UPS 정전 대응·원격 접속 환경을 총괄 운영했습니다.</li>
             </ul>
 
             <h4>㈜골프존 NXP 개발팀 · 연구원 (전문연구요원) · 2016.08 ~ 2017.09</h4>
@@ -682,5 +724,10 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <span class="site-footer-meta">최종 업데이트 <span class="num">2026.12</span> · <a href="https://github.com/kimsunk" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+    <a class="site-footer-top" href="#overview">↑ 맨 위로</a>
+  </footer>
 </body>
 </html>
