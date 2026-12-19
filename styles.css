@@ -839,6 +839,12 @@ tbody td {
   color: var(--ink-secondary);
 }
 
+@container (width >= 600px) {
+  #deep-leadership td.num {
+    white-space: nowrap;
+  }
+}
+
 @container (width < 600px) {
   .table-wrapper {
     border: none;
