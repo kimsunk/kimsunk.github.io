@@ -93,23 +93,14 @@
               <li>흩어져 있던 4개 영어 학습 서비스(리얼클래스 1.0, 브릿잉글리쉬, 닥터뮤지, 홈글리시)를 단일 차세대 플랫폼으로 통합하는 프로젝트의 백엔드를 혼자 설계·구현했습니다. (Python 3.7, Django 3.1, DRF, MySQL 8, AWS Elastic Beanstalk)</li>
               <li>콘텐츠 계층 ERD, 학습 로그 ERD, <code>deleted_at</code> 소프트 삭제 규칙, 멀티프로필 기반 이용권한 구조를 설계했습니다.</li>
               <li>스키마가 서로 다른 4개 레거시 DB를 인메모리 매핑 테이블과 원본 ID 추적 테이블 기반의 <strong>증분·멱등 마이그레이션 파이프라인</strong>으로 이관해, 원본 CMS가 수정되어도 변경분만 안전하게 재반영할 수 있게 만들었습니다.</li>
-              <li>총 <strong>865시간 분량</strong>(콘텐츠 329시간 + 강의 536시간) 영상에 Apple FairPlay·Widevine·PlayReady 멀티 DRM과 <code>ffmpeg</code>/Shaka Packager 기반 영상 인코딩(자막/썸네일, H.264/HEVC) 파이프라인을 구축했습니다.</li>
               <li>리얼클래스 1.0과 2.0이 동일 도메인에서 공존하도록 ALB+VPC PrivateLink·Global Accelerator 등 대안을 비교해 <strong>AWS API Gateway HTTP API</strong> 라우팅과 동시접속 성능 로깅을 구성하고 2020.12.17 정식 런칭했습니다. 이후 <strong>수만 명 규모 활성 유료 이용자</strong>를 보유한 회사 매출 1위 주력 서비스로 성장했습니다.</li>
-            </ul>
-
-            <h4>수리적 제품 설계 · 데이터 모델링 (2023)</h4>
-            <ul>
-              <li><strong>행운장학금 추첨 확률 모델 개선 (2023.12)</strong>: 기존 균등 시간 분포 추첨이 시간대별 응모량 차이 때문에 당첨 기회 편차를 만든다는 점을 발견해, 누적 응모 이력 기반 경험적 분포(CDF, 5분 단위)로 재설계하고 실제 분포 일치 여부까지 검증했습니다.</li>
-              <li><strong>장기 장학금 환급 구조 재설계 &amp; 학습 데이터 분석 (2023)</strong>: 42개월 장기 장학금 상품의 환급 구조를 수리적으로 재설계해 월 추가 기대비용을 <strong>약 78% 절감</strong>했고, 정답률 분석으로 불량 학습 문항 1,156개를 정제했습니다. 또한 구매월별 학습 생존 코호트·IR 지표 SQL 모델링과 반복 추출의 Redash 대시보드 자동화를 주도했습니다.</li>
             </ul>
 
             <h4>제품 백엔드 도메인 확장 (2021 ~ 2026)</h4>
             <ul>
               <li><strong>챌린지·환급·학습 API</strong>: 리얼클래스 핵심 리텐션 동력인 100일/마라톤 챌린지(미션 판정, 면제일, 알림톡), 학습 캘린더, 클래스 학습 테스트 API, 현금 환급과 포인트 보상을 통합하는 범용 <code>mission_reward</code> 스키마, BM 2.5~4.1 상품 정책(교차구매 방지, 환불계산기 연동)을 구현했습니다. 새벽 챌린지 검증 배치를 병렬화해 동시접속 1,000~4,000명 피크를 처리했습니다.</li>
-              <li><strong>홈글리시 · 주니어 서버리스 영상 합성 · 스쿨라이브 MVP</strong>: 입사 초기 P3 CMS와 홈글리시 챌린지·환급 API, Celery+SQS 비동기 푸시 데몬을 구축했고, 주니어(21세기영어)에서는 <strong>AWS Lambda + <code>ffmpeg</code> static + SQS(배치사이즈 1)</strong> 기반 비동기 워터마크/썸네일 영상 합성 파이프라인과 인코딩·용량 최적화를 구축했습니다. 2022년에는 스쿨라이브 MVP의 이용권·프로필·연령 분기·환불 연동을 백엔드 중심으로 구현했습니다.</li>
-              <li><strong>AI 회화 · 실시간 클래스 · 스피킹 (2024 ~ 2025)</strong>: AI 영어 회화 서비스(리얼 톡톡)의 대화 DB/API·온보딩·실패 자동 재시도·리포트 재생성 스케줄러를 구축하고, <strong>GPT-4 Turbo → GPT-4o 출시 당일 기술·단가 분석</strong>, <code>gpt-4o-mini</code> 티어드 모델링·Prompt Caching 검토 및 <strong>spaCy 기반 문장 마스킹 자동 판별 PoC</strong>를 수행했습니다. 리얼 아카데미에서는 Django Channels 기반 WebSocket 서버와 Async Bearer 인증 미들웨어를 구현했고, 리얼 스피킹에서는 <code>gpt-4o-transcribe</code>와 대화 컨텍스트 적용 및 쿼리 최적화를 수행했습니다.</li>
+              <li><strong>AI 회화 · 실시간 클래스 · 스피킹 (2024 ~ 2025)</strong>: AI 영어 회화 서비스(리얼 톡톡)의 대화 DB/API·온보딩·실패 자동 재시도·리포트 재생성 스케줄러를 구축했습니다. 리얼 아카데미에서는 Django Channels 기반 WebSocket 서버와 Async Bearer 인증 미들웨어를 구현했고, 리얼 스피킹에서는 <code>gpt-4o-transcribe</code>와 대화 컨텍스트 적용 및 쿼리 최적화를 수행했습니다.</li>
               <li><strong>엔터프라이즈 B2B 5사 링크 연동 프레임워크 (2024)</strong>: 공통 B2B 연동 모듈 리팩토링을 통해 멀티캠퍼스, 메가넥스트, 퍼스트브레인, 휴넷, 해커스 등 5개 기업 교육 플랫폼을 단일 프레임워크로 연동하고 QMS 어드민 일괄 입과/이력 관리 API를 구축했습니다.</li>
-              <li><strong>TM 비회원 링크 결제 &amp; 리얼라이브 홈 개편 (2026.10~12)</strong>: 서명·압축 암호화 링크 기반 비회원 결제 플로우의 백엔드 API와 라이브 수업 효율화(6→2개)에 맞춘 홈/다시보기 API 개편을 담당해 <strong>정주행 시청 +23%, 홈 신설 영역 클릭→시청 전환율 75%</strong>를 확인했습니다. <em>(웹 프론트엔드 구현은 Agentic Dev 영역 참조)</em></li>
             </ul>
           </div>
         </article>
@@ -133,9 +124,9 @@
             <ul>
               <li><strong>비용 이상 탐지 기반 애플리케이션·인프라 최적화 (2023.08~11)</strong>: 주니어 서비스의 Aurora I/O 비용이 반년 전 대비 수십 배 수준으로 급증한 이상 징후를 선제 발견했습니다. DB 로그를 추적해 10~15분마다 반복되는 고비용 쿼리를 특정하고, 대용량 JSON 컬럼 테이블의 인덱스·조회 구조 개선, 불필요하게 길게 실행되던 Lambda 로직 수정, EC2 적정 사양 산정 및 구형 ECR 이미지 정리를 추진했습니다. 그 결과 2023.06~08 대비 09~11 월평균 기준 <strong>Aurora I/O 99.0%</strong>, <strong>Lambda 96.8%</strong>(호출당 평균 컴퓨팅 사용량 114.55→6.25 GB·초, <strong>약 94.5% 감소</strong>), <strong>ECR 98.8%</strong>, <strong>EC2 45.9%</strong>를 절감했습니다. <em>(사용량 변화·팀 공동 개선 포함)</em></li>
               <li><strong>AWS 신규 요금제 발굴 및 CDN 비용 구조 전환 (2025.12~2026.01)</strong>: AWS가 CloudFront 신규 Business 정액 요금제를 출시한 지 약 한 달 반 만에 이를 선제 발굴하고, 전체 CDN 비용 대부분이 집중된 주력 배포(월 수십 TB)를 최적화 대상으로 선정했습니다. 기존 리셀러 계약 단가와 기술 선행 조건(OAI→OAC 전환, Lambda@Edge→CF Functions 대체)을 검증해 2026.01.07 적용을 완료했으며, 적용 시점 기준 해당 배포의 월 CDN 비용을 <strong>75%+ 절감</strong>했습니다.</li>
-              <li><strong>외부 솔루션 내재화 — Bitly·Imgix 교체 (2025~2026)</strong>: 도메인별 Bitly 구독과 Imgix 이미지 처리의 반복 비용을 줄이기 위해 구매 협상과 자체 구축 원가를 비교했습니다. 기존 CloudFront 인프라를 활용해 단축 URL(KVS + 사내 TMS/Nexus, 기존 6,236개 호환 유지)과 이미지 리사이징(Rust Lambda + OAC)을 자체 전환해, <strong>기존 구독 종료 후 추가 운영 비용을 사실상 0원 수준</strong>으로 낮출 수 있도록 구성했습니다.</li>
+              <li><strong>외부 솔루션 내재화 — Bitly·Imgix 교체 (2025~2026)</strong>: 도메인별 Bitly 구독과 Imgix 이미지 처리의 반복 비용을 줄이기 위해 구매 협상과 여러 자체 구축 방식을 비교·검토했습니다. 기존 엔터프라이즈 수준의 가용성을 최대한 유지하면서도 비용을 최소화할 수 있는 아키텍처를 고민해 AWS Managed 서비스 위주로 설계했으며, 기존 CloudFront 인프라를 활용해 단축 URL(KVS + 사내 TMS/Nexus, 기존 6,236개 호환 유지)과 이미지 리사이징(Rust Lambda + OAC)을 자체 전환해 <strong>기존 구독 종료 후 추가 운영 비용을 사실상 0원 수준</strong>으로 낮출 수 있도록 구성했습니다.</li>
               <li><strong>GitHub self-hosted runner 비용 구조 문제 파악 (2026)</strong>: CI/CD 운영 과정에서 GitHub self-hosted runner의 과금·유휴 자원 비용 구조 문제를 파악하고, ARM64 기반 runner 전환 및 워크플로우 효율화 방향을 정리해 개선했습니다.</li>
-              <li><strong>AWS RI/SP 약정 위험·수명주기 기반 투자 의사결정 (2021, 2023)</strong>: 단순 일괄 할인이 아니라 EC2 117대와 RDS·Redis 인스턴스 패밀리별 잔존 수명주기, 선납금 부담, 아키텍처 변경 시 약정 위험을 함께 고려해 3년/1년 RI와 Savings Plan 조합을 설계했고, 2023년에는 커버리지 누수 분석과 RDS Graviton 최초 제안을 바탕으로 재무팀과 협업해 Redis(6)·RDS(8)·EC2(7) RI 직접 일괄 계약을 실행했습니다.</li>
+              <li><strong>Graviton(ARM64) 초기 도입 · AWS RI/SP 투자 의사결정 (2021, 2023)</strong>: AWS Graviton2/T4g 인스턴스 서울 리전 출시(2021.02) 이후 이른 시점부터 선제적으로 검토·도입해 <strong>x86 → ARM64 전환을 통한 비용 절감을 주도</strong>했습니다. 또한 EC2 117대와 RDS·Redis 인스턴스 패밀리별 잔존 수명주기·선납금 부담·약정 위험을 분석해 3년/1년 RI와 Savings Plan 조합을 설계했고, 2023년에는 커버리지 누수 분석과 RDS Graviton 전환 제안을 바탕으로 Redis(6)·RDS(8)·EC2(7) RI 일괄 계약을 실행했습니다.</li>
               <li><strong>관측 품질 유지 기반 Sentry 과금 구조 개선 (2021, 2026)</strong>: 장애 감지 품질을 유지하면서 노이즈성 에러 이벤트 80%+를 정리(2021)하고, 조직 통합·과다 리플레이(100% 설정) 정상화·트레이스 샘플링 조정을 통해 구독 비용을 <strong>~60% 절감</strong>했습니다.</li>
             </ul>
 
@@ -172,7 +163,7 @@
                   </tr>
                   <tr>
                     <th scope="row">gp3 · Graviton · RI 계약 (2023)</th>
-                    <td data-label="구현 및 최적화 내용">RDS <code>io1(PIOPS)→gp3</code>·EBS 스냅샷 Archive 전환, RDS Graviton 최초 제안 및 EC2/RDS ARM64 전환, 재무팀 협업 Redis(6)·RDS(8)·EC2(7) 일괄 RI 계약, OpenAI VAT 면세</td>
+                    <td data-label="구현 및 최적화 내용">RDS <code>io1(PIOPS)→gp3</code>·EBS 스냅샷 Archive 전환, RDS Graviton 최초 제안 및 EC2/RDS ARM64 전환, Redis(6)·RDS(8)·EC2(7) 일괄 RI 계약, OpenAI VAT 면세</td>
                     <td data-label="절감 효과 / 구분">스토리지·컴퓨트 단가 지속 절감</td>
                   </tr>
                   <tr>
@@ -231,7 +222,7 @@
             <ul>
               <li><strong>전사 공통 Django 라이브러리 구축 (2021~)</strong>: <code>deleted_at</code> 소프트 삭제와 MySQL DB Trigger 자동 제약조건 검사기, API 버저닝 프레임워크, 서비스/어드민 듀얼 JWT 인증, 요청 단위 권한 캐싱, Redis 유저 캐싱, 서비스 간 통신 매니저를 구축해 6년간 여러 백엔드 서비스가 공유하는 표준 기반으로 활용했습니다.</li>
               <li><strong>QMS 3개 저장소 단일화 &amp; 도메인 정리 (2022, 2024)</strong>: 분산 관리되던 어드민·DB·커머스 저장소 3개를 하나로 통합해 배포·스키마 정합성 비용을 낮췄고, 5개 핵심 도메인을 DDD 경계에 맞춰 재정리했습니다.</li>
-              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 하이픈 API 기반 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링 및 <strong>5분 단위 288개 구간 경험적 CDF 확률 분포 재설계(2023.12, <a class="inline-link" href="#deep-product">01 항목 참고</a>)</strong>를 수행했습니다.</li>
+              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 하이픈 API 기반 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링을 수행했습니다.</li>
               <li><strong>멀티앱 계정·약관 통합 (2026.09)</strong>: 일본 소프트런칭(2026.10)에 맞춰 legacy/v2/v3 가입 통합, 앱별 Apple/LINE 소셜 자격증명 수명주기 관리, 메타데이터 기반 약관 정책, <strong>동의 전이 기반 게스트 승계</strong>, 서비스 철회/전체 탈퇴 분리를 구현했습니다.</li>
               <li><strong>104개 레거시 테이블 마이그레이션 편입 (2026)</strong>: 수동/레거시 DDL로 관리되던 104개 QMS 테이블을 Django 마이그레이션 이력으로 정식 편입하고 LIVE 스키마와 정렬했습니다. <em>(대규모 보일러플레이트 생성·검증에 Agentic Dev 병행)</em></li>
             </ul>
@@ -331,31 +322,31 @@
                     <th scope="row" class="num">2020</th>
                     <td data-label="역할">Backend Developer</td>
                     <td data-label="기여 지표" class="num">2,138커밋 · 리뷰 1</td>
-                    <td data-label="핵심 마일스톤">P3 CMS, 홈글리시 API(1,000 RPS), <strong>리얼클래스 2.0(865시간 DRM) 단독 런칭</strong>, 초기 RDS/CDN FinOps</td>
+                    <td data-label="핵심 마일스톤"><strong>리얼클래스 2.0 단독 런칭</strong>, 초기 RDS/CDN FinOps</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2021</th>
                     <td data-label="역할">Backend Developer</td>
                     <td data-label="기여 지표" class="num">361 PR · 리뷰 124</td>
-                    <td data-label="핵심 마일스톤">100일 챌린지/환급, 공통 Django·QMS 구축, AWS RI/SP 투자 설계·IAM MFA 강제·오퀴즈 복구</td>
+                    <td data-label="핵심 마일스톤">100일 챌린지/환급, 공통 Django·QMS 구축, Graviton(ARM64) 초기 도입·AWS RI/SP 설계·IAM MFA 강제·오퀴즈 복구</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2022</th>
                     <td data-label="역할">Senior BE</td>
                     <td data-label="기여 지표" class="num">304 PR · 리뷰 282</td>
-                    <td data-label="핵심 마일스톤">서울리전 AZ 장애 복구(05), QMS 3→1 통합, 스쿨라이브 MVP, GitHub 이관, 카카오 장애·하이픈 50% 절감</td>
+                    <td data-label="핵심 마일스톤">서울리전 AZ 장애 복구(05), QMS 3→1 통합, GitHub 이관, 카카오 장애·하이픈 50% 절감</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2023</th>
                     <td data-label="역할">백엔드 파트장</td>
                     <td data-label="기여 지표" class="num">255 PR · 리뷰 275</td>
-                    <td data-label="핵심 마일스톤">Copilot·리뷰봇 제안(02), 주니어 비용 이상 탐지, 추첨·장학금 환급 모델 재설계, 3사 일괄 RI</td>
+                    <td data-label="핵심 마일스톤">Copilot·리뷰봇 제안(02), 주니어 비용 이상 탐지, 3사 일괄 RI</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2024</th>
                     <td data-label="역할">파트장 → 팀장(EM)</td>
                     <td data-label="기여 지표" class="num">392 PR · 리뷰 606</td>
-                    <td data-label="핵심 마일스톤">리얼 톡톡(GPT-4o), 리얼 아카데미 WS, B2B 5사, 합병 PG 수수료 분석, <strong>Cursor IDE 조직 전환(08)</strong></td>
+                    <td data-label="핵심 마일스톤">리얼 톡톡, 리얼 아카데미 WS, B2B 5사, 합병 PG 수수료 분석, <strong>Cursor IDE 조직 전환(08)</strong></td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2025</th>
