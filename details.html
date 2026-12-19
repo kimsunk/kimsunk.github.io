@@ -66,7 +66,7 @@
         <ol class="deep-toc-list">
           <li><a class="deep-toc-link" href="#deep-product"><span class="deep-toc-num">01</span>제품 백엔드 · 고도화</a></li>
           <li><a class="deep-toc-link" href="#deep-cost"><span class="deep-toc-num">02</span>비용 이상 탐지 · FinOps</a></li>
-          <li><a class="deep-toc-link" href="#deep-platform"><span class="deep-toc-num">03</span>공통 Django · QMS/Nexus</a></li>
+          <li><a class="deep-toc-link" href="#deep-platform"><span class="deep-toc-num">03</span>공통 Django · 백오피스</a></li>
           <li><a class="deep-toc-link" href="#deep-reliability"><span class="deep-toc-num">04</span>동시성 · 장애복구 · 스케줄링</a></li>
           <li><a class="deep-toc-link" href="#deep-security"><span class="deep-toc-num">05</span>보안 거버넌스 · 자격증명</a></li>
           <li><a class="deep-toc-link" href="#deep-leadership"><span class="deep-toc-num">06</span>리딩 · AI 전환 · 연대기</a></li>
@@ -98,8 +98,8 @@
 
             <h4>제품 백엔드 도메인 확장 (2021 ~ 2026)</h4>
             <ul>
-              <li><strong>챌린지·환급·학습 API</strong>: 리얼클래스 핵심 리텐션 동력인 100일/마라톤 챌린지(미션 판정, 면제일, 알림톡), 학습 캘린더, 클래스 학습 테스트 API, 현금 환급과 포인트 보상을 통합하는 범용 <code>mission_reward</code> 스키마, BM 2.5~4.1 상품 정책(교차구매 방지, 환불계산기 연동)을 구현했습니다. 새벽 챌린지 검증 배치를 병렬화해 동시접속 1,000~4,000명 피크를 처리했습니다.</li>
-              <li><strong>AI 회화 · 실시간 클래스 · 스피킹 (2024 ~ 2025)</strong>: AI 영어 회화 서비스(리얼 톡톡)의 대화 DB/API·온보딩·실패 자동 재시도·리포트 재생성 스케줄러를 구축했습니다. 리얼 아카데미에서는 Django Channels 기반 WebSocket 서버와 Async Bearer 인증 미들웨어를 구현했고, 리얼 스피킹에서는 <code>gpt-4o-transcribe</code>와 대화 컨텍스트 적용 및 쿼리 최적화를 수행했습니다.</li>
+              <li><strong>챌린지·환급·학습 API</strong>: 리얼클래스 핵심 리텐션 동력인 100일/마라톤 챌린지(미션 판정, 면제일, 알림톡), 학습 캘린더, 클래스 학습 테스트 API, 현금 환급과 포인트 보상을 통합하는 범용 <code>mission_reward</code> 스키마, 다세대 상품 정책(교차구매 방지, 환불계산기 연동)을 구현했습니다. 새벽 챌린지 검증 배치를 병렬화해 동시접속 1,000~4,000명 피크를 처리했습니다.</li>
+              <li><strong>AI 회화 · 실시간 클래스 · 스피킹 (2024 ~ 2025)</strong>: AI 영어 회화 서비스의 대화 DB/API·온보딩·실패 자동 재시도·리포트 재생성 스케줄러를 구축했습니다. 실시간 클래스 서비스에서는 Django Channels 기반 WebSocket 서버와 Async Bearer 인증 미들웨어를 구현했고, AI 스피킹 서비스에서는 <code>gpt-4o-transcribe</code>와 대화 컨텍스트 적용 및 쿼리 최적화를 수행했습니다.</li>
               <li><strong>엔터프라이즈 B2B 5사 링크 연동 프레임워크 (2024)</strong>: 공통 B2B 연동 모듈 리팩토링을 통해 멀티캠퍼스, 메가넥스트, 퍼스트브레인, 휴넷, 해커스 등 5개 기업 교육 플랫폼을 단일 프레임워크로 연동하고 QMS 어드민 일괄 입과/이력 관리 API를 구축했습니다.</li>
             </ul>
           </div>
@@ -122,9 +122,9 @@
 
             <h4>문제 발굴 · 경제성 판단 핵심 사례</h4>
             <ul>
-              <li><strong>비용 이상 탐지 기반 애플리케이션·인프라 최적화 (2023.08~11)</strong>: 주니어 서비스의 Aurora I/O 비용이 반년 전 대비 수십 배 수준으로 급증한 이상 징후를 선제 발견했습니다. DB 로그를 추적해 10~15분마다 반복되는 고비용 쿼리를 특정하고, 대용량 JSON 컬럼 테이블의 인덱스·조회 구조 개선, 불필요하게 길게 실행되던 Lambda 로직 수정, EC2 적정 사양 산정 및 구형 ECR 이미지 정리를 추진했습니다. 그 결과 2023.06~08 대비 09~11 월평균 기준 <strong>Aurora I/O 99.0%</strong>, <strong>Lambda 96.8%</strong>(호출당 평균 컴퓨팅 사용량 114.55→6.25 GB·초, <strong>약 94.5% 감소</strong>), <strong>ECR 98.8%</strong>, <strong>EC2 45.9%</strong>를 절감했습니다. <em>(사용량 변화·팀 공동 개선 포함)</em></li>
+              <li><strong>비용 이상 탐지 기반 애플리케이션·인프라 최적화 (2023.08~11)</strong>: 자사 아동·청소년 대상 영어 서비스의 Aurora I/O 비용이 반년 전 대비 수십 배 수준으로 급증한 이상 징후를 선제 발견했습니다. DB 로그를 추적해 10~15분마다 반복되는 고비용 쿼리를 특정하고, 대용량 JSON 컬럼 테이블의 인덱스·조회 구조 개선, 불필요하게 길게 실행되던 Lambda 로직 수정, EC2 적정 사양 산정 및 구형 ECR 이미지 정리를 추진했습니다. 그 결과 2023.06~08 대비 09~11 월평균 기준 <strong>Aurora I/O 99.0%</strong>, <strong>Lambda 96.8%</strong>(호출당 평균 컴퓨팅 사용량 114.55→6.25 GB·초, <strong>약 94.5% 감소</strong>), <strong>ECR 98.8%</strong>, <strong>EC2 45.9%</strong>를 절감했습니다. <em>(사용량 변화·팀 공동 개선 포함)</em></li>
               <li><strong>AWS 신규 요금제 발굴 및 CDN 비용 구조 전환 (2025.12~2026.01)</strong>: AWS가 CloudFront 신규 Business 정액 요금제를 출시한 지 약 한 달 반 만에 이를 선제 발굴하고, 전체 CDN 비용 대부분이 집중된 주력 배포(월 수십 TB)를 최적화 대상으로 선정했습니다. 기존 리셀러 계약 단가와 기술 선행 조건(OAI→OAC 전환, Lambda@Edge→CF Functions 대체)을 검증해 2026.01.07 적용을 완료했으며, 적용 시점 기준 해당 배포의 월 CDN 비용을 <strong>75%+ 절감</strong>했습니다.</li>
-              <li><strong>외부 솔루션 내재화 — Bitly·Imgix 교체 (2025~2026)</strong>: 도메인별 Bitly 구독과 Imgix 이미지 처리의 반복 비용을 줄이기 위해 구매 협상과 여러 자체 구축 방식을 비교·검토했습니다. 기존 엔터프라이즈 수준의 가용성을 최대한 유지하면서도 비용을 최소화할 수 있는 아키텍처를 고민해 AWS Managed 서비스 위주로 설계했으며, 기존 CloudFront 인프라를 활용해 단축 URL(KVS + 사내 TMS/Nexus, 기존 6,236개 호환 유지)과 이미지 리사이징(Rust Lambda + OAC)을 자체 전환해 <strong>기존 구독 종료 후 추가 운영 비용을 사실상 0원 수준</strong>으로 낮출 수 있도록 구성했습니다.</li>
+              <li><strong>외부 솔루션 내재화 — Bitly·Imgix 교체 (2025~2026)</strong>: 도메인별 Bitly 구독과 Imgix 이미지 처리의 반복 비용을 줄이기 위해 구매 협상과 여러 자체 구축 방식을 비교·검토했습니다. 기존 엔터프라이즈 수준의 가용성을 최대한 유지하면서도 비용을 최소화할 수 있는 아키텍처를 고민해 AWS Managed 서비스 위주로 설계했으며, 기존 CloudFront 인프라를 활용해 단축 URL(KVS + 사내 통합 어드민, 기존 6,236개 호환 유지)과 이미지 리사이징(Rust Lambda + OAC)을 자체 전환해 <strong>기존 구독 종료 후 추가 운영 비용을 사실상 0원 수준</strong>으로 낮출 수 있도록 구성했습니다.</li>
               <li><strong>GitHub self-hosted runner 비용 구조 문제 파악 (2026)</strong>: CI/CD 운영 과정에서 GitHub self-hosted runner의 과금·유휴 자원 비용 구조 문제를 파악하고, ARM64 기반 runner 전환 및 워크플로우 효율화 방향을 정리해 개선했습니다.</li>
               <li><strong>Graviton(ARM64) 초기 도입 · AWS RI/SP 투자 의사결정 (2021, 2023)</strong>: AWS Graviton2/T4g 인스턴스 서울 리전 출시(2021.02) 이후 이른 시점부터 선제적으로 검토·도입해 <strong>x86 → ARM64 전환을 통한 비용 절감을 주도</strong>했습니다. 또한 EC2 117대와 RDS·Redis 인스턴스 패밀리별 잔존 수명주기·선납금 부담·약정 위험을 분석해 3년/1년 RI와 Savings Plan 조합을 설계했고, 2023년에는 커버리지 누수 분석과 RDS Graviton 전환 제안을 바탕으로 Redis(6)·RDS(8)·EC2(7) RI 일괄 계약을 실행했습니다.</li>
               <li><strong>관측 품질 유지 기반 Sentry 과금 구조 개선 (2021, 2026)</strong>: 장애 감지 품질을 유지하면서 노이즈성 에러 이벤트 80%+를 정리(2021)하고, 조직 통합·과다 리플레이(100% 설정) 정상화·트레이스 샘플링 조정을 통해 구독 비용을 <strong>~60% 절감</strong>했습니다.</li>
@@ -157,7 +157,7 @@
                     <td data-label="절감 효과 / 구분">본인인증 계약 <strong>50% 절감</strong> · 전송 단가 약 1/6</td>
                   </tr>
                   <tr>
-                    <th scope="row">주니어 비용 이상 탐지 (2023.08~11)</th>
+                    <th scope="row">아동·청소년 서비스 비용 이상 탐지 (2023.08~11)</th>
                     <td data-label="구현 및 최적화 내용">Aurora I/O 급증(반년 새 수십 배) 선제 발견 후 10~15분 고비용 쿼리·대용량 JSON 인덱스 개선, Lambda 로직 수정, EC2 적정 사양·구형 ECR 이미지 정리</td>
                     <td data-label="절감 효과 / 구분">Aurora I/O <strong>99.0%</strong> · Lambda 호출당 <strong>94.5%</strong>(월 96.8%) · ECR <strong>98.8%</strong> · EC2 <strong>45.9%</strong></td>
                   </tr>
@@ -183,12 +183,12 @@
                   </tr>
                   <tr>
                     <th scope="row">단축 URL 내재화 (2025~26)</th>
-                    <td data-label="구현 및 최적화 내용">Bitly 계약 협상과 자체 구축 원가 비교 후 기존 인프라 기반 <strong>CloudFront KVS + Nexus/TMS</strong> 자체 전환 및 기존 링크 6,236개 호환성 검증</td>
+                    <td data-label="구현 및 최적화 내용">Bitly 계약 협상과 자체 구축 원가 비교 후 기존 인프라 기반 <strong>CloudFront KVS + 사내 통합 어드민</strong> 자체 전환 및 기존 링크 6,236개 호환성 검증</td>
                     <td data-label="절감 효과 / 구분">교체 후 <strong>비용 사실상 0원 수준</strong> · 기존 계약 만료 후 반영</td>
                   </tr>
                   <tr>
                     <th scope="row">실시간 STT 전환 (2024, 2026)</th>
-                    <td data-label="구현 및 최적화 내용">코칭 STT를 GCP→Deepgram으로 전환(2024)하고, GV 스피킹을 리전별 <strong>Soniox(95%) + GCP 자동 폴백(5%)</strong> 하이브리드 라우팅으로 전환</td>
+                    <td data-label="구현 및 최적화 내용">음성 코칭 STT를 GCP→Deepgram으로 전환(2024)하고, 음성 스피킹 서비스를 리전별 <strong>Soniox(95%) + GCP 자동 폴백(5%)</strong> 하이브리드 라우팅으로 전환</td>
                     <td data-label="절감 효과 / 구분"><strong>전환 후 월 비용 90% 이상 절감 예상</strong> <em>(월 마감 후 확정)</em></td>
                   </tr>
                   <tr>
@@ -198,7 +198,7 @@
                   </tr>
                   <tr>
                     <th scope="row">S3 대상 데이터 · Sentry · 레거시</th>
-                    <td data-label="구현 및 최적화 내용">대용량 원본 S3 Intelligent-Tiering·10TB 코칭 CF 경유 재인코딩(<code>1/5~1/6</code> 단가)·<code>wav→m4a</code> 압축, Sentry 노이즈 80%+ 제거(2021)·조직/샘플링 조정(2026), 레거시 4개 서비스 정리</td>
+                    <td data-label="구현 및 최적화 내용">대용량 원본 S3 Intelligent-Tiering·10TB 음성 데이터 CloudFront 경유 재인코딩(<code>1/5~1/6</code> 단가)·<code>wav→m4a</code> 압축, Sentry 노이즈 80%+ 제거(2021)·조직/샘플링 조정(2026), 레거시 4개 서비스 정리</td>
                     <td data-label="절감 효과 / 구분"><strong>대상 데이터 한정</strong> S3 보관 <strong>80%+</strong> · Sentry <strong>~60%</strong> · 레거시 청산</td>
                   </tr>
                 </tbody>
@@ -212,25 +212,24 @@
           <header class="deep-item-head">
             <h3 class="deep-item-title">
               <span class="deep-num">03</span>
-              <span class="deep-title">공통 Django 기반 &amp; 백오피스 플랫폼 (QMS/Nexus)</span>
+              <span class="deep-title">공통 Django 기반 &amp; 통합 백오피스 플랫폼</span>
               <span class="deep-period">2021 ~ 2026</span>
             </h3>
-            <p class="deep-item-gist">공통 Django 라이브러리 구축 · QMS 3개 저장소 단일화 · 환급/추첨/계정 도메인 · 결제/정산 리뷰 및 정합성 보완 지원</p>
+            <p class="deep-item-gist">공통 Django 라이브러리 구축 · 환급/추첨/계정 도메인 · 결제/정산 리뷰 및 정합성 보완 지원</p>
           </header>
           <div class="deep-body">
             <h4>직접 설계·구축한 공통 기반 및 도메인</h4>
             <ul>
-              <li><strong>전사 공통 Django 라이브러리 구축 (2021~)</strong>: <code>deleted_at</code> 소프트 삭제와 MySQL DB Trigger 자동 제약조건 검사기, API 버저닝 프레임워크, 서비스/어드민 듀얼 JWT 인증, 요청 단위 권한 캐싱, Redis 유저 캐싱, 서비스 간 통신 매니저를 구축해 6년간 여러 백엔드 서비스가 공유하는 표준 기반으로 활용했습니다.</li>
-              <li><strong>QMS 3개 저장소 단일화 &amp; 도메인 정리 (2022, 2024)</strong>: 분산 관리되던 어드민·DB·커머스 저장소 3개를 하나로 통합해 배포·스키마 정합성 비용을 낮췄고, 5개 핵심 도메인을 DDD 경계에 맞춰 재정리했습니다.</li>
-              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 하이픈 API 기반 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링을 수행했습니다.</li>
-              <li><strong>멀티앱 계정·약관 통합 (2026.09)</strong>: 일본 소프트런칭(2026.10)에 맞춰 legacy/v2/v3 가입 통합, 앱별 Apple/LINE 소셜 자격증명 수명주기 관리, 메타데이터 기반 약관 정책, <strong>동의 전이 기반 게스트 승계</strong>, 서비스 철회/전체 탈퇴 분리를 구현했습니다.</li>
-              <li><strong>104개 레거시 테이블 마이그레이션 편입 (2026)</strong>: 수동/레거시 DDL로 관리되던 104개 QMS 테이블을 Django 마이그레이션 이력으로 정식 편입하고 LIVE 스키마와 정렬했습니다. <em>(대규모 보일러플레이트 생성·검증에 Agentic Dev 병행)</em></li>
+              <li><strong>전사 공통 Django 라이브러리 구축 (2021~)</strong>: <code>deleted_at</code> 소프트 삭제와 MySQL DB Trigger 자동 제약조건 검사기, 서비스 간 통신 매니저, 타입·모델 구조 표준화 등을 구축해 6년간 여러 백엔드 서비스가 공유하는 표준 기반으로 활용했습니다.</li>
+              <li><strong>환급·추첨(Raffle)·본인인증 도메인</strong>: N회차 부분/추가 환불·서류 관리 API, 본인/계좌인증 환급 자동화, 하드코딩되어 있던 추첨 엔진의 동시성 제어·DB 설정 기반 리팩토링을 수행했습니다.</li>
+              <li><strong>멀티앱 계정·약관 통합 (2026.09)</strong>: 단일 계정으로 여러 서비스를 제공하는 원칙에 따라 신규 서비스 런칭(2026.10)에 맞춰 구·신버전 가입 흐름을 통합하고, 앱별 Apple/LINE 소셜 자격증명 수명주기 관리, 메타데이터 기반 약관 정책, <strong>동의 전이 기반 게스트 승계</strong>, 서비스 철회/전체 탈퇴 분리를 구현했습니다.</li>
+              <li><strong>104개 레거시 테이블 마이그레이션 편입 (2026)</strong>: 수동/레거시 DDL로 관리되던 104개 백오피스 테이블을 Django 마이그레이션 이력으로 정식 편입하고 운영 스키마와 정렬했습니다. <em>(대규모 보일러플레이트 생성·검증에 Agentic Dev 병행)</em></li>
             </ul>
 
             <h4>결제·재무 정산 영역 (리뷰·이관 조율·정합성 보완 지원)</h4>
             <ul>
-              <li><strong>역할 범위</strong>: PG·해외결제·인앱결제 및 재무 정산(FMS) 도메인은 팀 내 전담 백엔드 동료들이 주력으로 설계·개발했습니다.</li>
-              <li><strong>기여 내용</strong>: 본인은 파트장·팀장으로서 QMS/FMS 저장소 코드리뷰(QMS 누적 936건)·아키텍처 검토를 맡았고, 2024.10 합병 PG 통합 시 <strong>높은 장기 할부 결제 비중을 고려한 PG사(중계형 vs 직연동) 수수료 구조 비교 분석</strong>을 주도해 의사결정 근거를 제공했습니다. 2025년 합병 시 PG/App Store/푸시 인증서 이관 조율과 FastAPI 기반 재무 정산 v2 초기에 DMS 마이그레이션·일부 정합성 로직을 지원했으며, 운영 중 확인된 포인트 잔액 역정규화(<code>remaining_amount</code> dual-write→청크 백필) 무중단 전환, 분납 후처리 누락의 멱등 복구, 결제 조회 N+1 개선 등 일부 정합성·성능 보완 작업에 참여했습니다.</li>
+              <li><strong>역할 범위</strong>: PG·해외결제·인앱결제 및 재무 정산 시스템 도메인은 팀 내 전담 백엔드 동료들이 주력으로 설계·개발했습니다.</li>
+              <li><strong>기여 내용</strong>: 본인은 파트장·팀장으로서 백오피스·재무 정산 저장소 코드리뷰(누적 936건)·아키텍처 검토를 맡았고, 2024.10 합병 PG 통합 시 <strong>높은 장기 할부 결제 비중을 고려한 PG사(중계형 vs 직연동) 수수료 구조 비교 분석</strong>을 주도해 의사결정 근거를 제공했습니다. 2025년 합병 시 PG/App Store/푸시 인증서 이관 조율과 FastAPI 기반 재무 정산 v2 초기에 DMS 마이그레이션·일부 정합성 로직을 지원했으며, 운영 중 확인된 포인트 잔액 역정규화(<code>remaining_amount</code> dual-write→청크 백필) 무중단 전환, 분납 후처리 누락의 멱등 복구, 결제 조회 N+1 개선 등 일부 정합성·성능 보완 작업에 참여했습니다.</li>
             </ul>
           </div>
         </article>
@@ -270,7 +269,7 @@
           <div class="deep-body">
             <ul>
               <li><strong>전사 AWS IAM MFA 강제 정책 &amp; WAF 협업 (2021.03~04)</strong>: 파트너사 보안 사고 권고에 맞춰 전사 AWS IAM 계정에 매체분리(모바일 OTP) 기반 MFA 강제 적용을 최초 제안·가이드 수립·미등록자 전수 추적을 완료했고, ALB WAF 카운팅 룰 확장에 협업했습니다.</li>
-              <li><strong>개인정보·권한 거버넌스 선제 개선 (2022 ~ 2024)</strong>: 환급 신분증 사본 등 개인정보의 국외 클라우드 드라이브 보관 리스크를 지적하고 <strong>국내 AWS 리전 암호화 보관 및 Export 구조 전환</strong>을 제안했습니다(2022.07). 또한 채용 PDF 마스킹 시 원본 텍스트 레이어 노출 위험 지적(2022.12), JWT 유효기간 18시간 강제화(2023.11), TM 어드민 읽기 전용/발신 차단 권한 분리(2024.11)를 적용했습니다.</li>
+              <li><strong>개인정보·권한 거버넌스 선제 개선 (2022 ~ 2024)</strong>: 환급 신분증 사본 등 개인정보의 국외 클라우드 드라이브 보관 리스크를 지적하고 <strong>국내 AWS 리전 암호화 보관 및 Export 구조 전환</strong>을 제안했습니다(2022.07). 또한 채용 PDF 마스킹 시 원본 텍스트 레이어 노출 위험 지적(2022.12), JWT 유효기간 18시간 강제화(2023.11), 영업·상담 어드민의 읽기 전용/발신 차단 권한 분리(2024.11)를 적용했습니다.</li>
               <li><strong>전사 OpenAPI / Swagger 노출 점검 및 차단 (2026.10)</strong>: Kubernetes 172개 ApplicationSet과 237개 릴리즈, Spring·FastAPI·Django 저장소를 조사하고 <strong>785개 URL에 대해 외부 무인증 GET 실측</strong>을 수행했습니다. UI 경로만 막히고 JSON/YAML 스펙 원문이 노출되던 누락 경로를 IP·RBAC 규칙으로 보완해 <strong>제한 대상 595개 URL 100% HTTP 403 차단</strong>을 검증했습니다.</li>
               <li><strong>정적 AWS Access Key 제거 (15+ 저장소)</strong>: 웹·API·레거시 저장소에 남아 있던 고정 AWS IAM 키를 EC2 Instance Profile 및 Vercel / GitHub Actions OIDC 기반 임시 자격증명으로 전환하고, 구형 MongoDB를 사설망으로 격리했습니다. <em>(다수 저장소 일괄 정리·검증에 Agentic Dev 활용)</em></li>
               <li><strong><code>orjson</code> CVE 당일 교체 및 패치</strong>: CVE 공개 당일 핵심 5개 저장소의 <code>orjson</code>을 <code>pydantic-core</code>로 교체했고, Django 5.2.20·SimpleJWT·Next.js·Node 22·Pillow 등 런타임/패키지 보안 패치와 전 환경 <code>DEBUG</code> 비활성화를 적용했습니다.</li>
@@ -328,25 +327,25 @@
                     <th scope="row" class="num">2021</th>
                     <td data-label="역할">Backend Developer</td>
                     <td data-label="기여 지표" class="num">361 PR · 리뷰 124</td>
-                    <td data-label="핵심 마일스톤">100일 챌린지/환급, 공통 Django·QMS 구축, Graviton(ARM64) 초기 도입·AWS RI/SP 설계·IAM MFA 강제·오퀴즈 복구</td>
+                    <td data-label="핵심 마일스톤">100일 챌린지/환급, 공통 Django·통합 백오피스 구축, Graviton(ARM64) 초기 도입·AWS RI/SP 설계·IAM MFA 강제·트래픽 폭주 복구</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2022</th>
                     <td data-label="역할">Senior BE</td>
                     <td data-label="기여 지표" class="num">304 PR · 리뷰 282</td>
-                    <td data-label="핵심 마일스톤">서울리전 AZ 장애 복구(05), QMS 3→1 통합, GitHub 이관, 카카오 장애·하이픈 50% 절감</td>
+                    <td data-label="핵심 마일스톤">서울리전 AZ 장애 복구(05), GitHub 이관, 카카오 장애·본인인증 계약 50% 절감</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2023</th>
                     <td data-label="역할">백엔드 파트장</td>
                     <td data-label="기여 지표" class="num">255 PR · 리뷰 275</td>
-                    <td data-label="핵심 마일스톤">Copilot·리뷰봇 제안(02), 주니어 비용 이상 탐지, 3사 일괄 RI</td>
+                    <td data-label="핵심 마일스톤">Copilot·리뷰봇 제안(02), 아동·청소년 서비스 비용 이상 탐지, 3사 일괄 RI</td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2024</th>
                     <td data-label="역할">파트장 → 팀장(EM)</td>
                     <td data-label="기여 지표" class="num">392 PR · 리뷰 606</td>
-                    <td data-label="핵심 마일스톤">리얼 톡톡, 리얼 아카데미 WS, B2B 5사, 합병 PG 수수료 분석, <strong>Cursor IDE 조직 전환(08)</strong></td>
+                    <td data-label="핵심 마일스톤">AI 회화·실시간 클래스 WS, B2B 5사, 합병 PG 수수료 분석, <strong>Cursor IDE 조직 전환(08)</strong></td>
                   </tr>
                   <tr>
                     <th scope="row" class="num">2025</th>
@@ -381,11 +380,11 @@
               주력 스택(Python 백엔드·MySQL·AWS) 외의 영역은 AI 없이 직접 작성하는 전문 분야가 아니며, 2026년부터 AI 코딩 에이전트(Claude Code·Codex)와 Stacked PR·자동 테스트·리뷰 워크플로우를 결합해 문제 정의, 설계, 검증, 배포를 직접 주도한 작업들입니다.
             </p>
             <ul>
-              <li><strong>웹 프론트엔드 (Next.js / React / TypeScript)</strong>: TM 비회원 링크 결제 웹 플로우, 리얼라이브 홈/다시보기 개편, 학습 로그 FIFO 큐와 오프라인 복구·다중 탭 세션 보호, 플레이어 HEVC→AVC 자동 복구 및 구간 반복 제어, 첫 로그인 JS 번들 축소, 어드민 공통 URL-history 조회 컴포넌트를 구현·출시했습니다.</li>
+              <li><strong>웹 프론트엔드 (Next.js / React / TypeScript)</strong>: 비회원 링크 결제 웹 플로우, 라이브 수업 홈/다시보기 개편, 학습 로그 FIFO 큐와 오프라인 복구·다중 탭 세션 보호, 플레이어 HEVC→AVC 자동 복구 및 구간 반복 제어, 첫 로그인 JS 번들 축소, 어드민 공통 URL-history 조회 컴포넌트를 구현·출시했습니다.</li>
               <li><strong>Android 태블릿 · 키오스크 앱 (Kotlin)</strong>: 태블릿 학습 앱의 Gradle 9.4 / AGP 9.2 / Kotlin 2.1 / KSP 빌드 체인 현대화와 레거시 로그인·미사용 SDK 대규모 정리, 토큰 선제 갱신, Knox 릴리즈 APK 8종 구성을 진행했습니다. 키오스크 제어 앱에서는 키보드 연결/재연결, Bluetooth 페어링, Android 16 권한 대응을 구현하고 단위 테스트 <strong>브랜치 커버리지 92%+</strong>로 검증했습니다.</li>
               <li><strong>전사 Reusable CI/CD · ChatOps 배포 (IDP)</strong>: Elastic Beanstalk 수동 배포를 GitHub Actions + ARM64 self-hosted runner 기반 ChatOps(<code>/deploy</code>) 및 Vercel 동시 릴리즈 파이프라인으로 전환해 저장소당 중복 CI YAML을 대폭 줄였습니다. OCI Provenance/SBOM 검증, SHA-pinned Actions 검사, 의존성 3일 유예 정책, Notion 릴리즈 노트↔GitHub 마일스톤 자동 정합화, AI PR 자동 리뷰 워크플로우(<a class="inline-link" href="#deep-leadership">06 항목 참고</a>)를 포함했습니다.</li>
               <li><strong>사내 AI 사용량·비용 대시보드 (2026.08~12)</strong>: FastAPI + PostgreSQL + Alembic + Next.js/React + SSE 기반 사내 Claude/Codex 공용 계정 사용량·비용 실시간 관측 도구를 구축했습니다. Async DB 세션 task 단위 격리, MVCC 증분 캐시 및 압축 스냅샷, 토큰 만료 예측 차트를 구현했습니다.</li>
-              <li><strong>Rust Lambda 이미지 CDN &amp; 레거시 서비스 정리</strong>: 기존 CloudFront 인프라와 Cold start를 줄인 Rust Lambda + OAC 리사이징 엔드포인트를 결합해 자체 이미지 처리 경로로 전환했고(교체 후 사실상 0원 수준, 기존 Imgix 구독 하향 예약 완료), 레거시 4개 서비스(리얼클래스 클래식·슈퍼팬·브릿잉글리쉬·닥터뮤지) 종료에 맞춰 법적 보존 대상 이력을 Nexus 읽기 전용 테이블로 이관했습니다.</li>
+              <li><strong>Rust Lambda 이미지 CDN &amp; 레거시 서비스 정리</strong>: 기존 CloudFront 인프라와 Cold start를 줄인 Rust Lambda + OAC 리사이징 엔드포인트를 결합해 자체 이미지 처리 경로로 전환했고(교체 후 사실상 0원 수준, 기존 Imgix 구독 하향 예약 완료), 종료된 레거시 4개 서비스의 법적 보존 대상 이력을 통합 백오피스 읽기 전용 테이블로 이관했습니다.</li>
             </ul>
           </div>
         </article>
