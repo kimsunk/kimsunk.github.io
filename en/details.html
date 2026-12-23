@@ -4,21 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Sunkyue Kim — Detailed Career History</title>
-  <meta name="description" content="Sunkyue Kim's detailed engineering career history — product backend design, FinOps, shared platform, concurrency &amp; incident bypasses, security, leadership &amp; AI transformation, Agentic Dev, and prior research">
-  <link rel="canonical" href="https://kimsunk.github.io/en/details.html">
+  <title>Sunkyue Kim — Detailed Career Record</title>
+  <meta name="description" content="Sunkyue Kim Detailed Career Record — 0-to-1 product scaling, concurrency &amp; EKS optimization, AI/voice serving &amp; AI review guardrails, FinOps trade-offs, security &amp; PBKDF2 migration, leadership &amp; shared Django submodule">
   <link rel="alternate" hreflang="ko" href="https://kimsunk.github.io/details.html">
   <link rel="alternate" hreflang="en" href="https://kimsunk.github.io/en/details.html">
   <link rel="alternate" hreflang="x-default" href="https://kimsunk.github.io/details.html">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="Sunkyue Kim">
-  <meta property="og:title" content="Sunkyue Kim — Detailed Career History">
-  <meta property="og:description" content="Sunkyue Kim's detailed engineering career history — product backend design, FinOps, shared platform, concurrency &amp; incident bypasses, security, leadership &amp; AI transformation, Agentic Dev, and prior research">
-  <meta property="og:url" content="https://kimsunk.github.io/en/details.html">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Sunkyue Kim — Detailed Career History">
-  <meta name="twitter:description" content="Sunkyue Kim's detailed engineering career history — product backend design, FinOps, shared platform, concurrency &amp; incident bypasses, security, leadership &amp; AI transformation, Agentic Dev, and prior research">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,13 +28,12 @@
         <li><a href="index.html">Resume</a></li>
         <li><a href="details.html" aria-current="page">Career Details</a></li>
         <li class="nav-divider" aria-hidden="true"></li>
-        <li><a href="#deep-product">Product</a></li>
-        <li><a href="#deep-cost">FinOps</a></li>
-        <li><a href="#deep-reliability">Reliability</a></li>
-        <li><a href="#deep-security">Security</a></li>
-        <li><a href="#deep-leadership">Leadership</a></li>
-        <li class="nav-divider" aria-hidden="true"></li>
-        <li class="lang-switch" aria-label="Language">
+        <li><a href="#deep-product">0→1·Product</a></li>
+        <li><a href="#deep-reliability">EKS·Scale</a></li>
+        <li><a href="#deep-ai-serving">AI·Voice</a></li>
+        <li><a href="#deep-tradeoff">FinOps</a></li>
+        <li><a href="#deep-security-platform">Security</a></li>
+        <li class="lang-switch" aria-label="Language switcher">
           <a href="../details.html" hreflang="ko" lang="ko" data-lang-choice="ko">KO</a>
           <span class="lang-sep" aria-hidden="true">/</span>
           <a href="details.html" hreflang="en" lang="en" data-lang-choice="en" aria-current="true">EN</a>
@@ -57,604 +46,333 @@
     <section id="overview" class="page-head" aria-labelledby="page-title">
       <div class="hero-header">
         <h1 id="page-title" class="page-title">
-          Detailed Career History<span class="en-name">Sunkyue Kim</span>
+          Detailed Career Record<span class="en-name">Sunkyue Kim · 김선규</span>
         </h1>
         <span class="email-graphic hero-email"><img class="email-img email-img-light" src="../contact-light.png" alt="Email address" width="148" height="15" decoding="async" draggable="false"><img class="email-img email-img-dark" src="../contact-dark.png" alt="Email address" width="148" height="15" decoding="async" draggable="false"></span>
       </div>
       <p class="page-lead">
-        <a class="inline-link" href="index.html">← Back to resume summary</a>
+        <a class="inline-link" href="index.html">← Back to Resume Overview</a>
         <span class="page-lead-sep" aria-hidden="true">·</span>
-        <span>Architecture context, trade-offs, verified metrics, and prior research history organized by domain.</span>
+        <span>Structured around problem framing, architectural trade-offs, first-principles implementation, and production outcomes.</span>
       </p>
     </section>
 
     <section id="deep-dive" class="details-section" aria-labelledby="deep-heading">
       <h2 id="deep-heading">
-        <span class="section-kicker">01</span>Detailed Engineering Record
+        <span class="section-kicker">01</span>Domain Deep Dives
       </h2>
 
-      <nav class="deep-toc" aria-label="Detailed career history table of contents">
+      <nav class="deep-toc" aria-label="Detailed career record contents">
         <ol class="deep-toc-list">
-          <li><a class="deep-toc-link" href="#deep-product"><span class="deep-toc-num">01</span>Product Backend &amp; Business Expansion</a></li>
-          <li><a class="deep-toc-link" href="#deep-cost"><span class="deep-toc-num">02</span>Cost Anomalies &amp; FinOps</a></li>
-          <li><a class="deep-toc-link" href="#deep-platform"><span class="deep-toc-num">03</span>Shared Django &amp; Backoffice</a></li>
-          <li><a class="deep-toc-link" href="#deep-reliability"><span class="deep-toc-num">04</span>Concurrency, Scheduling &amp; Bypass</a></li>
-          <li><a class="deep-toc-link" href="#deep-security"><span class="deep-toc-num">05</span>Security &amp; Credentials</a></li>
-          <li><a class="deep-toc-link" href="#deep-leadership"><span class="deep-toc-num">06</span>Leadership, AI &amp; Timeline</a></li>
-          <li><a class="deep-toc-link" href="#deep-agentic"><span class="deep-toc-num">07</span>Agentic Dev Domains</a></li>
-          <li><a class="deep-toc-link" href="#deep-prior"><span class="deep-toc-num">08</span>Prior Research &amp; VR</a></li>
-          <li><a class="deep-toc-link" href="#deep-personal"><span class="deep-toc-num">09</span>Personal Projects &amp; Teaching</a></li>
+          <li><a class="deep-toc-link" href="#deep-product"><span class="deep-toc-num">01</span>0→1 Product &amp; Core Business Scaling</a></li>
+          <li><a class="deep-toc-link" href="#deep-reliability"><span class="deep-toc-num">02</span>Concurrency, EKS Ops &amp; Incident Bypass</a></li>
+          <li><a class="deep-toc-link" href="#deep-ai-serving"><span class="deep-toc-num">03</span>AI/Voice Serving &amp; AI Review Guardrails</a></li>
+          <li><a class="deep-toc-link" href="#deep-tradeoff"><span class="deep-toc-num">04</span>Trade-Offs &amp; FinOps Decisions</a></li>
+          <li><a class="deep-toc-link" href="#deep-security-platform"><span class="deep-toc-num">05</span>Security, Zero-Day &amp; PBKDF2 Migration</a></li>
+          <li><a class="deep-toc-link" href="#deep-leadership"><span class="deep-toc-num">06</span>Leadership, AI Policy, Submodule &amp; CI/CD</a></li>
+          <li><a class="deep-toc-link" href="#deep-prior"><span class="deep-toc-num">07</span>Prior Research, Reverse Eng. &amp; Teaching</a></li>
         </ol>
       </nav>
 
       <div id="deep-dive-list" class="deep-list">
-        <!-- 01 Product Backend -->
+        <!-- 01 Product & Business Expansion -->
         <article class="deep-item" id="deep-product">
           <header class="deep-item-head">
             <h3 class="deep-item-title">
               <span class="deep-num">01</span>
-              <span class="deep-title">Product Backend Launch &amp; Core Business Expansion</span>
+              <span class="deep-title">0→1 Product Launch &amp; Core Business Scaling</span>
               <span class="deep-period">2020 – 2026</span>
             </h3>
-            <p class="deep-item-gist">RealClass 2.0 solo launch · TM guest checkout links · Socra AI multi-app · 6-partner B2B · GV/RA14 unification · Legacy retirement</p>
+            <p class="deep-item-gist">Solo 0→1 flagship launch · Tens-of-billions KRW challenge/refund · Multi-DRM/codec streaming · Multi-app SSO · B2B &amp; account unification</p>
           </header>
           <div class="deep-body">
             <ul class="case-list">
               <li class="case-item">
-                <div class="case-title">RealClass 2.0 — 0→1 Solo Backend Design &amp; Launch <span class="case-period">Aug – Dec 2020</span></div>
+                <div class="case-title">Flagship English Learning Platform (RealClass 2.0) — Solo 0→1 Backend Design &amp; Launch <span class="case-period">2020.08 – 2020.12</span></div>
                 <p class="case-desc">
-                  Solo-architected and implemented the unified backend consolidating four English-learning services (RealClass 1.0, BritEnglish, Dr. Muzy, Homeglish)—covering content/learning-log ERDs, <code>deleted_at</code> soft deletion, multi-profile entitlements, and multi-DRM (FairPlay, Widevine, PlayReady) encoding for 865 hours of video.
-                </p>
-                <p class="case-desc">
-                  Migrated four disparate legacy databases via an incremental, idempotent source-ID tracking pipeline, evaluated <code>ALB + VPC PrivateLink</code> and Global Accelerator before choosing AWS API Gateway HTTP API coexistence routing, and launched Dec 17, 2020. The platform grew into the company's #1 revenue service with tens of thousands of active paying users.
+                  Solo-architected and built the next-generation backend consolidating 4 fragmented English learning services, migrating 4 heterogeneous databases via incremental, idempotent pipelines. Selected AWS API Gateway HTTP API coexistence routing over <code>ALB + VPC PrivateLink</code> and <code>Global Accelerator</code>, launching the platform that grew into the company's #1 revenue service with tens of thousands of paying users.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">TM Guest Checkout Links &amp; Temporary-to-Full Account Conversion <span class="case-period">Oct – Nov 2026</span></div>
+                <div class="case-title">Comprehensive Challenge &amp; Multi-Ten-Billion KRW Scholarship Refund Platform <span class="case-period">2020 – 2026</span></div>
                 <p class="case-desc">
-                  Eliminated signup friction in the core telesales (TM) revenue channel by building signed, encrypted time-limited guest checkout links, optimal coupon auto-selection, post-payment temporary account provisioning with AlimTalk onboarding, and terms-based full account conversion—spanning backend APIs and web checkout flows <em>(Agentic Dev)</em>.
+                  Architected and evolved the challenge and scholarship refund backend handling <strong>tens of billions of KRW cumulatively</strong> over 6 years. By <strong>avoiding over-abstraction while designing for the next stage of expansion</strong>, generalized recurring challenge variants (daily, weekly, marathon, 365/100-day, speaking, partner) into product/business-model-independent structures—allowing rapid delivery of new rules (grace days, pass expiry, multi-currency split refunds) by reusing existing architecture instead of rewriting from scratch. Built automated Hyphen identity/bank-account verification, batch payout state management, finance revenue-allocation/forecasting pipelines, parallelized dawn verification batches, and hierarchical caching with Stale-While-Revalidate for midnight/top-of-hour peaks (1,000–3,000 concurrent users).
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Socra AI Japan Launch — Multi-App Account, Terms &amp; v4 Auth <span class="case-period">Sep – Dec 2026</span></div>
+                <div class="case-title">Core Video Streaming Pipeline — Multi-DRM, Dual HLS/DASH &amp; Dynamic Multi-Codec Delivery <span class="case-period">2020 – 2026</span></div>
                 <p class="case-desc">
-                  Unified RealClass, RealSpeaking, Real Academy, and Socra AI under a single account system—implementing per-app Apple/LINE/Google/Kakao/Naver social credential lifecycles, metadata-driven terms with audit trails, consent-transfer guest-to-account upgrades, separate per-service withdrawal vs full deletion, and v4 unified authentication replacing legacy v2/v3 flows.
+                  Designed and built a <strong>Widevine, PlayReady, and FairPlay Multi-DRM</strong> streaming pipeline with <strong>simultaneous HLS/DASH fMP4 packaging</strong> (<code>ffmpeg</code> and Shaka Packager) covering 865+ hours of learning content. Tuned <strong>Variable Bitrate (VBR)</strong> ladders and <strong>keyframe (GOP) / segment encoding parameters</strong> to balance playback quality, bandwidth efficiency, rapid seeking for sentence repetition, and CDN delivery, and implemented <strong>dynamic multi-codec serving</strong> delivering HEVC where supported with automatic AVC fallback.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">GV Speaking &amp; Real Academy (RA14) Unification <span class="case-period">Nov – Dec 2026</span></div>
+                <div class="case-title">Global AI Service Launch — Unified Multi-App Account, Terms &amp; SSO Architecture <span class="case-period">2026.09 – 2026.12</span></div>
                 <p class="case-desc">
-                  Consolidated previously separate accounts, child profiles, and entitlements into a single login system—resolving 6+ MySQL InnoDB index gap-lock deadlocks discovered during migration and adding automated Java contract and MySQL migration CI checks.
+                  Unified 4 service apps under a single account system for a new AI service launch in Japan. Implemented per-app social credential lifecycles (Apple/LINE), metadata-driven terms &amp; audit history, consent-transition guest account succession, decoupled per-service opt-out vs. full account deletion, and a unified authentication/SSO layer replacing legacy auth.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Enterprise B2B 6-Partner Integration Framework <span class="case-period">2024 – 2026</span></div>
+                <div class="case-title">Operations-Oriented Product Design — B2B 6-Partner Isolation &amp; Multi-Service Account Unification <span class="case-period">2024 – 2026</span></div>
                 <p class="case-desc">
-                  Refactored shared B2B modules so six corporate and partner channels (Multicampus, Meganext, FirstBrain, Hunet, Hackers, and Santa B2B/TOEFL) ran on one framework, complete with QMS bulk-enrollment APIs, history tracking, and scheduled learning transitions.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Phased Retirement of 4 Legacy Services &amp; Legal Archival <span class="case-period">Oct – Dec 2026</span></div>
-                <p class="case-desc">
-                  Mapped AWS dependencies and statutory retention obligations across RealClass Classic, Superfan, BritEnglish, and Dr. Muzy—blocking new payments and migrating under-5-year payment, refund, and coupon records into read-only unified backoffice (Nexus) tables to enable safe shutdown of legacy servers and databases.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">AI Conversation, Live Classes, Challenges &amp; Zoom Pipelines <span class="case-period">2021 – 2026</span></div>
-                <p class="case-desc">
-                  Built 100-day/marathon challenges (parallelized overnight verification handling 1,000–4,000 concurrent peaks) and a generic <code>mission_reward</code> schema. Delivered AI English-conversation (Real TalkTalk) APIs with LLM failure auto-retries and report-regeneration schedulers, Django Channels WebSocket + async Bearer auth for live classes, <code>gpt-4o-transcribe</code> integration, and redesigned Zoom registration/role/attendance pipelines.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">288-Bin Empirical CDF Raffle Redesign &amp; Quiz Item Cleanup <span class="case-period">2023</span></div>
-                <p class="case-desc">
-                  Identified that time-uniform raffle draws skewed win odds across traffic hours; redesigned the algorithm using a 5-minute, 288-bin empirical cumulative distribution function (CDF) derived from actual entry history and requested post-launch distribution verification. Also solo-built class quiz APIs and pruned 1,156 defective items using historical accuracy data.
+                  Paired technical architecture with <strong>contract, enrollment, billing, and CS operational workflows</strong>. Built a shared integration framework for 6 B2B partners (Multicampus, Meganext, FirstBrain, Hunet, Hackers, Santa) and <strong>proactively proposed B2B/B2C domain separation</strong> so partner expansion never disrupts B2C operations. Also proactively drove <strong>zero-downtime account and license unification</strong> across separated English learning services, eliminating chronic CS and operational overhead.
                 </p>
               </li>
             </ul>
           </div>
         </article>
 
-        <!-- 02 FinOps -->
-        <article class="deep-item" id="deep-cost">
-          <header class="deep-item-head">
-            <h3 class="deep-item-title">
-              <span class="deep-num">02</span>
-              <span class="deep-title">Cost Anomaly Detection &amp; Cloud/SaaS Economics (FinOps)</span>
-              <span class="deep-period">2020 – 2026</span>
-            </h3>
-            <p class="deep-item-gist">CloudFront flat-rate 75%+ · Real-time STT ~85% expected · Imgix replacement · Children's-service anomaly · AWS RI/SP, Graviton, Valkey &amp; Sentry</p>
-          </header>
-          <div class="deep-body">
-            <p class="sub-note">
-              Starting in Apr 2020 with no dedicated FinOps team, I continuously analyzed and optimized cloud infrastructure, media delivery, and SaaS spend. Figures below represent percentage reductions from actual billing and usage comparisons.
-            </p>
-
-            <ul class="case-list">
-              <li class="case-item">
-                <div class="case-title">Early Discovery of AWS Flat-Rate CDN Plan <span class="case-period">Dec 2025 – Jan 2026</span></div>
-                <p class="case-desc">
-                  Spotted AWS's new CloudFront Business flat-rate plan six weeks after launch and targeted the flagship distribution responsible for the vast majority of CDN spend (tens of TB/month). Validated reseller pricing and prerequisites (OAI→OAC, Lambda@Edge→CF Functions) to cut monthly CDN cost on that distribution by <strong>75%+ at rollout</strong>.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Real-Time STT Multi-Vendor Hybrid Routing &amp; Auto-Fallback <span class="case-period">2024, 2026</span></div>
-                <p class="case-desc">
-                  After shifting coaching STT from GCP to Deepgram (2024), moved GV Speaking live STT to region-aware <strong>Soniox (95%) + single-retry GCP auto-fallback (5%)</strong> routing—preserving quality and resilience while targeting <strong>~85% monthly cost reduction (~95% at full rollout)</strong>.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Image CDN Replacement — Rust Lambda + CloudFront OAC <span class="case-period">Dec 2026</span></div>
-                <p class="case-desc">
-                  Built a low-cold-start <strong>Rust Lambda + OAC (<code>/_r/</code>)</strong> Imgix-compatible resizing endpoint on existing Qualson AWS CloudFront infrastructure and migrated product web image references <em>(Agentic Dev)</em>. Marginal ongoing cost is near zero, with the existing Imgix plan downgrade scheduled.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Children's-Service Cost Anomaly Detection &amp; Lambda Fix <span class="case-period">Aug – Nov 2023</span></div>
-                <p class="case-desc">
-                  Caught a tens-of-multiples Aurora I/O spike alongside oversized Lambda, EC2, and ECR spend. <strong>Directly fixed runaway Lambda code</strong> (avg compute/call 114.55 → 6.25 GB·s, <strong>−94.5%</strong>) and partnered with the product engineer to optimize hot SQL/indexes and prune EC2/ECR—cutting monthly averages by <strong>Aurora I/O −99.0%</strong>, <strong>Lambda −96.8%</strong>, <strong>ECR −98.8%</strong>, and <strong>EC2 −45.9%</strong>. <em>(Includes traffic shifts and joint team work.)</em>
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Short-URL Build-vs-Buy Cost Decision <span class="case-period">2025 – 2026</span></div>
-                <p class="case-desc">
-                  Flagged recurring per-domain Bitly costs, compared Enterprise negotiations against serverless build costs to set the CloudFront KVS direction, oversaw domain/migration data validation, and cancelled auto-renewal. <em>(QMS/TMS short-URL management implementation was led by a teammate.)</em>
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">AWS RI/SP Strategy, Graviton, Valkey &amp; Sentry <span class="case-period">2020 – 2026</span></div>
-                <p class="case-desc">
-                  Designed a lifecycle/risk-based 3-yr/1-yr RI + Savings Plan mix across 117 EC2s and RDS/Redis (<strong>~40%+ structural cut</strong> on core segments). Led <code>io1→gp3</code>, <strong>Graviton (ARM64) migration (2023)</strong>, bulk RIs (21 units), MySQL 5.7 EOL consolidation, Redis→Valkey 8.0 (<strong>~20%</strong>), S3 Intelligent-Tiering (target datasets <strong>−80%+</strong>), and Sentry noise/replay/sampling cleanup (<strong>~60%</strong>).
-                </p>
-              </li>
-            </ul>
-
-            <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="cost-table-caption">
-              <table>
-                <caption id="cost-table-caption">Summary of Key Cloud, Media &amp; SaaS Cost Optimizations</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Area</th>
-                    <th scope="col">Key Action</th>
-                    <th scope="col">Impact / Notes</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Early RDS/EC2 &amp; RI/SP (2020–21)</th>
-                    <td data-label="Key Action">Downsized oversized RDS, lifecycle/risk-based 3-yr/1-yr RI + SP mix across 117 EC2s</td>
-                    <td data-label="Impact / Notes"><strong>~40%+ structural reduction</strong> on core EC2/RDS</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Contracts &amp; Egress (2022)</th>
-                    <td data-label="Key Action">Zero-cost RDS rebalancing, ID-verification contract reduction, CloudFront static-asset rule</td>
-                    <td data-label="Impact / Notes">ID contract <strong>−50%</strong> · egress unit cost ~1/6</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Children's-Service Anomaly (2023)</th>
-                    <td data-label="Key Action">Detected Aurora I/O spike; direct Lambda fix + joint SQL/EC2/ECR optimization</td>
-                    <td data-label="Impact / Notes">Aurora I/O <strong>−99.0%</strong> · Lambda/call <strong>−94.5%</strong> · ECR <strong>−98.8%</strong> · EC2 <strong>−45.9%</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">gp3, Graviton &amp; Valkey (2023–25)</th>
-                    <td data-label="Key Action">RDS <code>io1→gp3</code>, Graviton (2023), bulk RIs (21), MySQL 5.7 EOL consolidation, Redis→Valkey 8.0</td>
-                    <td data-label="Impact / Notes">Legacy surcharges avoided · cache <strong>~20%</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row">CloudFront Flat-Rate (Dec 2025–Jan 2026)</th>
-                    <td data-label="Key Action">Early Business plan discovery; flagship distribution (tens of TB/mo) OAI→OAC switch</td>
-                    <td data-label="Impact / Notes"><strong>75%+ monthly reduction</strong> at rollout</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Imgix Cutover &amp; Bitly Decision (2025–26)</th>
-                    <td data-label="Key Action">Qualson AWS Rust Lambda+OAC (Agentic Dev) · Bitly build-vs-buy &amp; cancellation (peer built)</td>
-                    <td data-label="Impact / Notes"><strong>Near-zero marginal cost</strong> post-switch</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Real-Time STT Switch (2024, 2026)</th>
-                    <td data-label="Key Action">Coaching Deepgram (2024); GV Speaking <strong>Soniox (95%) + GCP fallback (5%)</strong></td>
-                    <td data-label="Impact / Notes"><strong>~85% monthly cut expected</strong> (~95% full rollout)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">S3, Sentry &amp; Legacy Retirement</th>
-                    <td data-label="Key Action">S3 Intelligent-Tiering &amp; 10TB CF re-encode, Sentry noise/sampling cleanup, 4 legacy retired</td>
-                    <td data-label="Impact / Notes"><strong>Target sets:</strong> S3 <strong>−80%+</strong> · Sentry <strong>~60%</strong></td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </article>
-
-        <!-- 03 Shared Django Platform -->
-        <article class="deep-item" id="deep-platform">
-          <header class="deep-item-head">
-            <h3 class="deep-item-title">
-              <span class="deep-num">03</span>
-              <span class="deep-title">Shared Django Foundation &amp; Unified Backoffice Platform</span>
-              <span class="deep-period">2021 – 2026</span>
-            </h3>
-            <p class="deep-item-gist">6-year shared Django library · 3-repo QMS consolidation · 104-table migration import · Payment/settlement review &amp; consistency fixes</p>
-          </header>
-          <div class="deep-body">
-            <ul class="case-list">
-              <li class="case-item">
-                <div class="case-title">Shared Django Library &amp; QMS Consolidation <span class="case-period">2021 – 2026</span></div>
-                <p class="case-desc">
-                  Built <code>deleted_at</code> soft-deletion tooling, automatic MySQL DB trigger constraint validators, inter-service managers, and model/type standards used across backend services for 6 years. Consolidated 3 separate QMS repos into one (2022) and brought 104 legacy tables under Django migration control (2026).
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Refunds, Raffle &amp; Multi-App Auth Domains <span class="case-period">2021 – 2026</span></div>
-                <p class="case-desc">
-                  Delivered N-installment partial/additional refund APIs, automated identity/bank refund flows, and concurrency-safe DB-driven raffle refactoring. In 2026, consolidated legacy and next-gen login flows under the single-account v4 authentication and terms platform.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Payments &amp; Settlement Review, Fee Analysis &amp; Consistency Fixes <span class="case-period">2024 – 2026</span></div>
-                <p class="case-desc">
-                  <em>(PG, global/IAP billing &amp; settlement systems were primarily built by dedicated teammates.)</em> Supported 936 cumulative code reviews and 2025 merger coordination. Led an aggregator-vs-direct PG fee comparison grounded in long-term installment share (2024), and implemented atomic/idempotent recovery for missed installment post-processing plus zero-downtime point-balance denormalization (<code>remaining_amount</code> dual-write → chunked backfill).
-                </p>
-              </li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 04 Reliability & Concurrency -->
+        <!-- 02 Reliability, Concurrency & Scheduling -->
         <article class="deep-item" id="deep-reliability">
           <header class="deep-item-head">
             <h3 class="deep-item-title">
-              <span class="deep-num">04</span>
-              <span class="deep-title">Concurrency, Distributed Scheduling &amp; High-Traffic Bypass</span>
+              <span class="deep-num">02</span>
+              <span class="deep-title">Concurrency Control, EKS Operations, Distributed Scheduling &amp; Incident Bypass</span>
               <span class="deep-period">2020 – 2026</span>
             </h3>
-            <p class="deep-item-gist">MySQL InnoDB deadlock elimination · Celery Beat leader election · YouTube ad 14-min bypass · OTLP resilience · Caching &amp; query tuning</p>
+            <p class="deep-item-gist">EKS worker isolation·PgBouncer·Graceful Shutdown · InnoDB deadlock root-cause · Distributed leader election · 14-min ad outage bypass</p>
           </header>
           <div class="deep-body">
             <ul class="case-list">
               <li class="case-item">
-                <div class="case-title">MySQL InnoDB Deadlock Root-Cause Resolution <span class="case-period">Jul – Nov 2026</span></div>
+                <div class="case-title">EKS Workload Optimization, DB Connection Pooling (PgBouncer) &amp; Graceful Shutdown <span class="case-period">2025 – 2026</span></div>
                 <p class="case-desc">
-                  Diagnosed deadlocks caused by Django's default <code>save()</code> updating unchanged FK columns, triggering parent-table Shared (S) vs Exclusive (X) lock conflicts. Eliminated them via <code>update_fields</code>, tighter conversation/profile row locks, external I/O lock separation, and serialized async writes—alongside 6+ index gap-lock deadlocks during the GV/RA14 migration.
+                  Optimized EKS workloads through <strong>sync/async (WSGI/ASGI) worker isolation</strong>, KEDA autoscaling and node-packing resource tuning, and automatic worker recycling (<code>max-requests</code>) to eliminate memory leaks and OOMs. Used Observability data to diagnose first-query planning latency, RDS Proxy timeout mismatches, and session pollution, proposing and rolling out <strong>PgBouncer connection pooling</strong> with the Platform team. Prevented task loss under <strong>EKS Karpenter termination policies</strong> via Graceful Shutdown (<code>terminationGracePeriodSeconds</code>/<code>preStop</code>) and Celery <code>acks_late</code>/<code>prefetch_multiplier=1</code> tuning, and analyzed a Spot same-AZ simultaneous reclamation 503 outage to propose a <strong>zero-cost multi-AZ spread constraint</strong> with the Platform team.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Low-Complexity Distributed Scheduling &amp; Redis Fallback <span class="case-period">2026</span></div>
+                <div class="case-title">MySQL InnoDB Deadlock Root-Cause Resolution <span class="case-period">2026.07 – 2026.11</span></div>
                 <p class="case-desc">
-                  Instead of adding external coordinator infrastructure, built a <strong>MySQL-backed Celery Beat distributed leader elector</strong> and <strong>local-cache fallback for Redis outages</strong>. Migrated 24 live scheduled jobs to Celery to retire APScheduler entirely, protected by EB Docker graceful drain and ASG Instance Protection hooks.
+                  Traced deadlocks to the InnoDB lock level where Django's default <code>save()</code> updated unchanged FK columns, triggering parent-table Shared (S) vs. Exclusive (X) lock conflicts. Resolved 6+ deadlock classes—including index gap-lock contention during large-scale service migration—via minimal <code>update_fields</code> writes, narrower row locks, moving external I/O outside transactions, and serialized async writes.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">New Year YouTube Masthead Ad FE Outage — 14-Min Infra Bypass <span class="case-period">Dec 31, 2020</span></div>
+                <div class="case-title">Distributed Scheduling, Failure Fallbacks &amp; High-Load Caching/Query Tuning <span class="case-period">2024 – 2026</span></div>
                 <p class="case-desc">
-                  Caught a mobile landing crash immediately after launch and traced it to a frontend <code>IntersectionObserver</code> <code>rootMargin</code> <code>NaN</code> error and missing <code>type</code> parameters. <strong>Bypassed traffic to the root page within 14 minutes</strong> to protect ad spend, then shipped a CloudFront Lambda@Edge rule preserving UTM params while injecting <code>type=119</code> for zero-downtime recovery.
+                  Implemented a <strong>MySQL-backed Celery Beat distributed leader elector</strong> without extra coordinator infra, <strong>local cache fallback during Redis outages</strong>, and AWS Elastic Beanstalk Docker graceful drain with ASG termination protection. Built Nginx HTTP caching, hierarchical refund caching with Stale-While-Revalidate, coupon pool <code>SKIP LOCKED</code>, payment N+1 elimination, and lightweight CPU-isolated media workers.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">High-Traffic Caching, Media Pipelines &amp; OTLP Fork Safety <span class="case-period">2024 – 2026</span></div>
+                <div class="case-title">New Year's Eve YouTube Masthead FE Crash — 14-Min Bypass &amp; Lambda@Edge Recovery <span class="case-period">2020.12.31</span></div>
                 <p class="case-desc">
-                  Implemented Nginx HTTP caching on public catalog/coupon APIs, tiered caching with Stale-While-Revalidate refresh for refund APIs, <code>SKIP LOCKED</code> coupon pools, payment-query N+1 removal, lightweight CPU worker separation for media sync (bypassing Django startup), and <strong>OTLP HTTP connection-pool reset after Gunicorn fork</strong>.
+                  Diagnosed an immediate mobile landing crash (FE <code>IntersectionObserver</code> <code>NaN</code> and missing required query parameters) right as a YouTube masthead campaign launched. Shipped a <strong>query-string-stripping root bypass in 14 minutes</strong> to halt traffic loss, then restored full attribution with zero downtime by injecting missing parameters in CloudFront Lambda@Edge while preserving UTM tags.
                 </p>
               </li>
             </ul>
           </div>
         </article>
 
-        <!-- 05 Security -->
-        <article class="deep-item" id="deep-security">
+        <!-- 03 AI/Voice Serving -->
+        <article class="deep-item" id="deep-ai-serving">
+          <header class="deep-item-head">
+            <h3 class="deep-item-title">
+              <span class="deep-num">03</span>
+              <span class="deep-title">AI &amp; Voice (STT/LLM) Serving Backend &amp; AI Review Guardrails</span>
+              <span class="deep-period">2024 – 2026</span>
+            </h3>
+            <p class="deep-item-gist">Resilient FE↔BE↔ML WS streaming design · Multi-vendor STT routing (~85% est. savings) · AI conversation · Full-codebase AI review</p>
+          </header>
+          <div class="deep-body">
+            <ul class="case-list">
+              <li class="case-item">
+                <div class="case-title">Resilient FE↔BE↔ML WebSocket Streaming Architecture Design <span class="case-period">2025</span></div>
+                <p class="case-desc">
+                  Designed the initial communication architecture for a new AI tutor's LLM streaming chat to prevent inference aborts and token loss on client disconnects. Decoupled <strong>FE↔ASGI (Django Channels)↔Redis Stream↔Celery gevent Worker↔ML Backend</strong> so workers continue persisting ML chunks to Redis Streams and DB across disconnects, with 4-state reconnect via <code>job_id</code> and <code>last_entry_id</code> (<code>XRANGE</code> backfill + live resume, DB fallback on completion, and <code>Job Lock</code> collision guard). <em>(Led architecture design; backend peers led detailed implementation)</em>
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Real-Time Voice STT Multi-Vendor Hybrid Routing &amp; Automatic Fallback <span class="case-period">2024, 2026</span></div>
+                <p class="case-desc">
+                  Balanced the cost burden of a single premium vendor (GCP) against latency/outage risks of a hard cutover. Migrated voice coaching STT from GCP to Deepgram (2024), built region-aware <strong>Soniox (95%) + 1-retry GCP automatic fallback (5%)</strong> for real-time speaking—achieving <strong>~85% expected monthly cost reduction (~95% at full cutover)</strong>—and migrated AI speaking transcription to <code>gpt-4o-transcribe</code> (2026.10).
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">AI English Conversation, Live Class WebSockets &amp; Full-Codebase AI Review Guardrails <span class="case-period">2024 – 2026</span></div>
+                <p class="case-desc">
+                  Built the AI conversation DB/API layer with automated retry scheduling for external LLM latency, plus Django Channels WebSockets and Async Bearer auth for live video classes. Overcame diff-only review-bot limitations by transitioning backend repos to Claude Code full-codebase automated PR review, separating deterministic rules into Ruff static linting, and building multi-repo review CI with OAuth fallback.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 04 Trade-off & FinOps -->
+        <article class="deep-item" id="deep-tradeoff">
+          <header class="deep-item-head">
+            <h3 class="deep-item-title">
+              <span class="deep-num">04</span>
+              <span class="deep-title">Complexity vs. Cost Trade-Off Decisions (FinOps)</span>
+              <span class="deep-period">2020 – 2026</span>
+            </h3>
+            <p class="deep-item-gist">APScheduler→Celery · DMS+RDS lightweight DW · CloudFront 75%+ · Imgix/Bitly in-housing · Platform FinOps proposals · RI/SP</p>
+          </header>
+          <div class="deep-body">
+            <ul class="case-list">
+              <li class="case-item">
+                <div class="case-title">Staged Worker Evolution — APScheduler Consolidation to Safe Celery Migration <span class="case-period">2020 – 2026</span></div>
+                <p class="case-desc">
+                  During early and growth stages, deliberately avoided dedicated Celery broker/worker overhead by <strong>consolidating web and scheduled jobs via APScheduler</strong>. Built production safeguards—<strong>AWS AutoScaling Instance Protection &amp; Lifecycle Hooks</strong> (preventing mid-batch scale-in kills) and <strong>duplicate-execution guards</strong>—and once async complexity warranted it, safely migrated all 24 scheduled jobs to <strong>Celery</strong> with MySQL leader election and graceful drain.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Right-Sized Lightweight Data Warehouse — AWS DMS + Analytics RDS + Redash <span class="case-period">2021 – 2026</span></div>
+                <p class="case-desc">
+                  Evaluated our data volume and query patterns and determined that a <strong>columnar OLAP data warehouse (BigQuery, Redshift, etc.)</strong> would be over-investment in query/ETL cost and operational overhead. Intentionally chose <strong>AWS DMS + dedicated analytics RDS + Redash</strong> to isolate production DB load while running company-wide cohort, revenue, and refund analytics cost-effectively.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Proactive AWS Pricing Discovery &amp; CDN Architecture Transition <span class="case-period">2025.12 – 2026.01</span></div>
+                <p class="case-desc">
+                  Spotted AWS CloudFront's new Business flat-rate plan ~6 weeks after launch and targeted the primary distribution driving most CDN spend (tens of TB/month). Verified reseller rates and prerequisites (OAI→OAC, Lambda@Edge→CF Functions) and executed the cutover, reducing that distribution's monthly CDN cost by <strong>75%+</strong>.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Third-Party SaaS In-Housing by Maintenance &amp; TCO Criteria — Imgix &amp; Bitly <span class="case-period">2025 – 2026</span></div>
+                <p class="case-desc">
+                  Evaluated <strong>ongoing maintenance and TCO</strong> alongside subscription fees, in-housing only workloads that require <strong>virtually zero maintenance and run near-free on existing AWS managed services</strong>. Replaced Imgix with a low-cold-start <strong>Rust Lambda + CloudFront OAC (<code>/_r/</code>)</strong> resizing path (<em>Agentic Dev</em>, legacy plan downgrade scheduled), and led serverless Bitly replacement on CloudFront Functions + KVS—preserving 6,236 legacy short links for <strong>~99% annual operating cost savings</strong> post-expiry.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Proactive Company-Wide Cloud FinOps Proposals to Platform/Infra Team <span class="case-period">2025 – 2026</span></div>
+                <p class="case-desc">
+                  Audited AWS/infra inefficiencies beyond my own services and proposed actionable optimizations to the Platform team: ElastiCache Redis 7.1→Valkey (~20% immediate savings, RI continuity, dev/stage right-sizing); Self-hosted GitHub Runner memory right-sizing based on 2-week telemetry; high-I/O Aurora <code>I/O-Optimized</code>; AWS Org-wide RI/SP sharing; EKS memory-bound Graviton (<code>r7i→r6g/r7g</code>, 15–25% savings) &amp; Spot rolling/On-Demand fallback; reclaiming <strong>99.2%</strong> unused prod Redis keys (9.56/9.64 GiB); shared Amazon MQ vhosts; PgBouncer over RDS Proxy; and TGW vs. VGW trade-offs.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">AWS RI/SP Commitment Risk Design, Graviton, Valkey &amp; Sentry <span class="case-period">2020 – 2026</span></div>
+                <p class="case-desc">
+                  Analyzed lifecycles across 117 EC2s and RDS/Redis fleets to design blended 1-yr/3-yr RI + Savings Plans (<strong>~40%+ savings</strong> on core workloads), and drove <code>io1→gp3</code>, <strong>Graviton migration (2023)</strong>, bulk RI (21 instances), MySQL 5.7 EOL consolidation, Redis→Valkey 8.0 (<strong>~20% savings</strong>), S3 Intelligent-Tiering (<strong>80%+</strong> on target data), and Sentry org consolidation/sampling (<strong>~60% savings</strong>).
+                </p>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 05 Security, Zero-Day & PBKDF2 Migration -->
+        <article class="deep-item" id="deep-security-platform">
           <header class="deep-item-head">
             <h3 class="deep-item-title">
               <span class="deep-num">05</span>
-              <span class="deep-title">Security Governance &amp; Credential Modernization</span>
-              <span class="deep-period">2021 – 2026</span>
+              <span class="deep-title">Security Guardrails, Zero-Day Response &amp; Zero-Downtime Crypto Migration</span>
+              <span class="deep-period">2020 – 2026</span>
             </h3>
-            <p class="deep-item-gist">OpenAPI 785 URL external audit · 15+ repos IAM Role/OIDC · Same-day orjson CVE swap · IAM MFA · Domestic PII proposal · Admin SSO</p>
+            <p class="deep-item-gist">Linux kernel &amp; orjson zero-day · SHA-256→PBKDF2 zero-downtime migration · AWS WAR top-rated VPC · OpenAPI 785 URLs · OIDC</p>
           </header>
           <div class="deep-body">
             <ul class="case-list">
               <li class="case-item">
-                <div class="case-title">Company-Wide OpenAPI / Swagger Exposure Audit &amp; Remediation <span class="case-period">Oct 2026</span></div>
+                <div class="case-title">Rapid Zero-Day Response — Linux Kernel (CVE-2026-98432) &amp; orjson <span class="case-period">2026</span></div>
                 <p class="case-desc">
-                  Drove external unauthenticated GET verification across 785 URLs and directly implemented Swagger IP restrictions plus concurrent schema-generation race fixes across RealClass, QMS, and shared modules. Collaborating with DevOps and service teams to close raw JSON/YAML gaps behind UI blocks, verified 100% HTTP 403 blocking across all 595 restricted URLs.
+                  Immediately upon disclosure of a critical Linux kernel network/packet vulnerability (<code>CVE-2026-98432</code>, CVSS 9.8, AWS Security Bulletin <code>2026-160-AWS</code>), assessed blast radius by LB routing and exposed ports, rolled out shell-level mitigations fleet-wide, and added reboot-resilient monitoring/auto-reapply to safely buy time before completing formal kernel and Amazon Linux 2023 upgrades. Also replaced <code>orjson</code> with <code>pydantic-core</code> / stdlib <code>json</code> across 5 core backend repos on the day of CVE disclosure.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Static AWS Key Removal (15+ Repos) &amp; Same-Day CVE Response <span class="case-period">Dec 2026</span></div>
+                <div class="case-title">Zero-Downtime Legacy Password Migration from Raw SHA-256 to PBKDF2 <span class="case-period">2026.09</span></div>
                 <p class="case-desc">
-                  Migrated hardcoded AWS Access Keys across 15+ web, API, and legacy repositories to EC2 Instance Profiles and Vercel / GitHub Actions OIDC temporary credentials <em>(with Agentic Dev for multi-repo cleanup)</em>. Replaced zero-day vulnerable <code>orjson</code> with <code>pydantic-core</code> across 5 core repos the day the CVE dropped.
+                  Safely migrated legacy unsalted 64-char SHA-256 passwords to PBKDF2 in 3 phases with zero downtime or forced resets: (1) registered standard <code>PBKDF2PasswordHasher</code> as default alongside legacy verification to transparently upgrade active users on login; (2) protected dormant accounts without plaintext recovery via a custom hasher and idempotent batch command wrapping existing digests with per-record salts (<code>PBKDF2(SHA256(pw), salt)</code>); (3) normalized passwordless accounts to Django's <code>unusable</code> format via rolling-deploy-compatible reads and atomic 500-row PK keyset backfills with conditional UPDATE guards.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">PII Storage, Authentication &amp; Access Governance <span class="case-period">2021 – 2026</span></div>
+                <div class="case-title">AWS WAR Top-Rated VPC, OpenAPI External Audit, OIDC &amp; Security Governance <span class="case-period">2020 – 2026</span></div>
                 <p class="case-desc">
-                  Flagged risks of storing refund ID copies on overseas cloud drives and proposed encrypted domestic AWS region storage (2022). Enforced company-wide AWS IAM mobile-OTP MFA (2021), standardized corporate-domain Google/Okta SSO across admin tools (2026), and implemented progressive/proactive PBKDF2 migration and shared AES256 AEAD encryption.
+                  Architected a best-practice AWS VPC and network isolation topology earning the <strong>top rating in AWS Well-Architected Review (WAR)</strong>. Led an external unauthenticated GET audit across 785 OpenAPI/Swagger URLs, fixing IP restrictions and concurrent schema generation races (100% HTTP 403 block verified across all 595 restricted endpoints with DevOps/peer teams). Migrated 15+ repos from static AWS keys to IAM Roles and Vercel/GitHub OIDC, flagged cross-border ID-copy storage risk and proposed domestic AWS region encrypted storage (2022), enforced company-wide IAM MFA (2021), and built shared AES256 AEAD encryption.
                 </p>
               </li>
             </ul>
           </div>
         </article>
 
-        <!-- 06 Leadership & Timeline -->
+        <!-- 06 Leadership, AI Policy, Common Submodule & CI/CD -->
         <article class="deep-item" id="deep-leadership">
           <header class="deep-item-head">
             <h3 class="deep-item-title">
               <span class="deep-num">06</span>
-              <span class="deep-title">Engineering Leadership, AI Transformation &amp; Annual Timeline</span>
+              <span class="deep-title">Technical Leadership, AI Dev Policy, Shared Django Submodule &amp; CI/CD</span>
               <span class="deep-period">2020 – 2026</span>
             </h3>
-            <p class="deep-item-gist">2,412 PR reviews · Part Lead → 12-person EM → Senior IC · AI budgeting &amp; usage dashboard · Full-codebase AI review transition</p>
+            <p class="deep-item-gist">Part Lead→12-person EM→Senior IC · Study/seminar lead · AI budget &amp; observability · Shared submodule (2,297 commits) · Reusable CI/CD</p>
           </header>
           <div class="deep-body">
             <ul class="case-list">
               <li class="case-item">
-                <div class="case-title">Company AI Adoption, Budgeting &amp; Usage Observability <span class="case-period">2023 – 2026</span></div>
+                <div class="case-title">Engineering Leadership, Technical Seminars &amp; Return to Senior IC <span class="case-period">2020 – 2026</span></div>
                 <p class="case-desc">
-                  Proposed GitHub Copilot and an automated PR review bot early (Feb 2023), drove the team-wide Cursor IDE switch (Aug 2024), and secured an autonomous AI budget policy with a Claude Max PoC (Jul 2025). In 2026, built a real-time AI usage dashboard (FastAPI + PostgreSQL + Next.js + SSE) to allocate Max 20x seats and reclaim idle subscriptions.
+                  Acted as a key hiring decision-maker even prior to formal management, then served as Backend Part Lead and Engineering Manager for a 12-person FE+BE team (hiring, performance reviews, OKRs, release governance across 4 orgs) with 2,412 cumulative code reviews before voluntarily transitioning to Senior IC in May 2026 to focus on hands-on architecture and delivery.
+                </p>
+                <p class="case-desc">
+                  Organized and presented weekly backend/engineering seminars covering Python architecture patterns (FastAPI service layers, Unit of Work, DI), MySQL schema/indexing/scaling, AWS VPC networking &amp; distributed connection control, Docker/Django &amp; Kubernetes CronJobs, refactoring, computer architecture &amp; cache/I/O, Python/Django LTS upgrades, tooling standardization (<code>uv</code>/<code>ruff</code>/<code>lefthook</code>), Django Styleguide, and company-wide algorithm studies.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Full-Codebase AI Review Decision &amp; Workflow Infrastructure <span class="case-period">2026</span></div>
+                <div class="case-title">AI Development Policy Evolution, Autonomous Budgets &amp; Usage Observability <span class="case-period">2023 – 2026</span></div>
                 <p class="case-desc">
-                  Moved backend repos off diff-only bots to Claude Code full-codebase automated reviews, setting direction for a minimal bootloader, central conventions, monotonic rule codes (e.g., <code>PERF0001</code>), Ruff separation, and non-engineer-friendly release summaries. Directly built the <code>Python-BE-template</code> review CI and OAuth fallback workflows. <em>(Convention/release-note skills were implemented by a peer; runner <code>bubblewrap</code> setup with DevOps.)</em>
+                  Led company-wide AI-native adoption: first proposed GitHub Copilot (<code>2023.02</code>) → full-team Cursor IDE rollout after validation (<code>2024.08</code>) → autonomous per-engineer AI budget policy &amp; Claude Max 5x PoC (<code>2025.07</code>) → unit-economics-driven expansion of Claude Max 20x (Ultra) &amp; ChatGPT Pro shared pools with API credit offset optimization (<code>2026</code>).
+                </p>
+                <p class="case-desc">
+                  Recognizing that growing AI spend requires transparent governance and waste prevention for leadership and finance, proactively built a real-time Claude/Codex shared-pool usage observability platform (FastAPI + PostgreSQL + SSE; web UI via Agentic Dev) to drive dynamic seat rebalancing, idle/offboarded license reclamation, and data-backed budget allocation.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">People Leadership, Code Reviews &amp; Return to Senior IC <span class="case-period">2020 – 2026</span></div>
+                <div class="case-title">Company-Wide Shared Django Submodule — API, Model &amp; Observability Standardization <span class="case-period">2020 – 2026</span></div>
                 <p class="case-desc">
-                  Completed 2,412 external PR reviews (246 Bitbucket approvals + 2,166 GitHub) and led weekly backend study sessions and architecture onboarding. Served as a key hiring decision-maker even prior to management, led a 12-person FE+BE team (evaluations, OKRs, 4-team release governance), and voluntarily returned to Senior IC in May 2026 to focus on hands-on engineering.
+                  Architected and maintained the shared Django submodule across services for 6 years (2,297 commits led), maximizing code reuse and consistency: <code>TypeModel</code>/<code>TypeModelField</code> for unified Enum/Object/Choice validation, <code>HasCreatedUpdated</code>/<code>HasDeletedAt</code> base models with an automated MySQL <code>deleted_at</code> Trigger checker, and encrypted/masked/timezone-aware fields.
                 </p>
-              </li>
-            </ul>
-
-            <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="chronicle-table-caption">
-              <table>
-                <caption id="chronicle-table-caption">Annual Roles, Output &amp; Key Milestones (2020 – 2026)</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Year</th>
-                    <th scope="col">Role</th>
-                    <th scope="col">Activity</th>
-                    <th scope="col">Key Milestones</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row" class="num">2020</th>
-                    <td data-label="Role">Backend Developer</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2020-12-01&amp;to=2020-12-31" target="_blank" rel="noopener noreferrer">2,138 commits</a></td>
-                    <td data-label="Key Milestones"><strong>RealClass 2.0 solo launch</strong>, YouTube ad 14-min bypass &amp; Lambda@Edge, early RDS/CDN FinOps</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2021</th>
-                    <td data-label="Role">Backend Developer</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2021-12-01&amp;to=2021-12-31" target="_blank" rel="noopener noreferrer">361 PRs · 124 reviews</a></td>
-                    <td data-label="Key Milestones">100-day challenge/refunds, shared Django &amp; QMS, AWS RI/SP strategy, IAM MFA enforcement</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2022</th>
-                    <td data-label="Role">Senior BE</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2022-12-01&amp;to=2022-12-31" target="_blank" rel="noopener noreferrer">304 PRs · 282 reviews</a></td>
-                    <td data-label="Key Milestones">3-repo QMS consolidation, domestic-region PII proposal, GitHub migration, ID contract −50%</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2023</th>
-                    <td data-label="Role">Backend Part Lead</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2023-12-01&amp;to=2023-12-31" target="_blank" rel="noopener noreferrer">255 PRs · 275 reviews</a></td>
-                    <td data-label="Key Milestones">288-bin CDF raffle &amp; quiz cleanup, children's-service anomaly/Lambda fix, Graviton &amp; bulk RIs, Copilot proposal</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2024</th>
-                    <td data-label="Role">Part Lead → EM</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2024-12-01&amp;to=2024-12-31" target="_blank" rel="noopener noreferrer">392 PRs · 606 reviews</a></td>
-                    <td data-label="Key Milestones">AI conversation &amp; live-class WS, 5-partner B2B, Deepgram STT, PG fee analysis, <strong>Cursor rollout</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2025</th>
-                    <td data-label="Role">EM, Product Team 1</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2025-12-01&amp;to=2025-12-31" target="_blank" rel="noopener noreferrer">372 PRs · 778 reviews</a></td>
-                    <td data-label="Key Milestones">Merger migration coordination, Valkey 8.0, <strong>autonomous AI budget &amp; Claude Max PoC</strong>, <strong>CloudFront flat-rate discovery</strong></td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2026</th>
-                    <td data-label="Role">EM → Senior IC</td>
-                    <td data-label="Activity" class="num"><a class="inline-link" href="https://github.com/Sunkyue-Kim?tab=overview&amp;from=2026-12-01&amp;to=2026-12-31" target="_blank" rel="noopener noreferrer">3,441 PRs · 346 reviews<br>(Agentic Dev)</a></td>
-                    <td data-label="Key Milestones">TM checkout links, Socra AI multi-app/v4 auth, GV/RA14 &amp; Soniox STT (~85% expected), 4 legacy retired, CF flat-rate &amp; Imgix cutover, InnoDB deadlocks, Celery leader, OpenAPI/OIDC/CVE, AI dashboard &amp; CI/CD</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </article>
-
-        <!-- 07 Agentic Dev -->
-        <article class="deep-item" id="deep-agentic">
-          <header class="deep-item-head">
-            <h3 class="deep-item-title">
-              <span class="deep-num">07</span>
-              <span class="deep-title">Agentic Dev — AI-Assisted Extension Domains</span>
-              <span class="deep-period">2026</span>
-            </h3>
-            <p class="deep-item-gist">Web FE, Android, Rust Lambda &amp; Reusable CI/CD delivered with AI coding agents outside primary Python backend stack</p>
-          </header>
-          <div class="deep-body">
-            <p class="sub-note">
-              Outside my core stack (Python backend, MySQL, AWS), these are not hand-coded primary specialties. Starting in 2026, I paired AI coding agents (Claude Code, Codex) with stacked PRs, automated tests, and strict review workflows to personally drive problem framing, design, verification, and production rollout.
-            </p>
-            <ul class="case-list">
-              <li class="case-item">
-                <div class="case-title">Web Frontend (Next.js / React / TypeScript)</div>
                 <p class="case-desc">
-                  Shipped TM guest checkout-link flows, Imgix→CloudFront (<code>/_r/</code>) web cutovers, FIFO learning-log queues with offline recovery and multi-tab session guards, HEVC→AVC player fallback with A–B repeat controls, initial login JS bundle reductions, and shared admin URL-history components.
+                  Standardized <code>drf-spectacular</code> Swagger generation with field-level deprecations, unified response envelopes, exception handlers, per-request query-count profilers, JWT/WebSocket Async Bearer &amp; internal-domain-restricted Google/Okta Admin SSO (<code>django-allauth</code>), and a <strong>shared HTTP client with trace/context propagation and 429 retry for multi-server distributed tracing &amp; observability</strong>, alongside async cache refresh and DB lock-retry utilities.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Android Tablet &amp; Kiosk Apps (Kotlin)</div>
+                <div class="case-title">Reusable CI/CD &amp; ChatOps Release Platform <span class="case-period">2026</span></div>
                 <p class="case-desc">
-                  Modernized the tablet app toolchain (Gradle 9.4 / AGP 9.2 / Kotlin 2.1 / KSP), removed legacy code and unused SDKs, added proactive token refresh, wired Soniox real-time STT, and configured 8 Knox release APKs. For the kiosk controller app, delivered keyboard reconnect, Bluetooth pairing, and Android 16 permission handling (92%+ unit-test branch coverage).
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Company-Wide Reusable CI/CD, ChatOps &amp; Internal Tooling</div>
-                <p class="case-desc">
-                  Migrated manual Elastic Beanstalk deploys to GitHub Actions + ARM64 self-hosted runner ChatOps (<code>/deploy</code>) and concurrent Vercel releases, sharply eliminating duplicate CI YAML. Included OCI provenance/SBOM checks, SHA-pinned Actions, 3-day dependency cooldowns, Notion↔GitHub milestone sync, the AI usage dashboard UI, and Rust Lambda image resizing.
+                  Replaced manual Elastic Beanstalk deployments with Reusable GitHub Actions workflows on ARM64 self-hosted runners, ChatOps (<code>/deploy</code>), and synchronized Vercel releases—cutting 10,000+ lines of duplicate CI YAML—while enforcing OCI Provenance/SBOM verification, SHA-pinned Actions, 3-day dependency cooldowns, and Notion↔GitHub milestone sync.
                 </p>
               </li>
             </ul>
           </div>
         </article>
 
-        <!-- 08 Prior Experience -->
+        <!-- 07 Prior Research, Engineering & Teaching -->
         <article class="deep-item" id="deep-prior">
           <header class="deep-item-head">
             <h3 class="deep-item-title">
-              <span class="deep-num">08</span>
-              <span class="deep-title">Prior Research, VR &amp; Embedded Engineering Experience</span>
-              <span class="deep-period">2010 – 2019</span>
+              <span class="deep-num">07</span>
+              <span class="deep-title">Prior Research, Data Reverse Engineering, Systems &amp; Teaching</span>
+              <span class="deep-period">2007 – 2019</span>
             </h3>
-            <p class="deep-item-gist">Gachon Neuroscience · Golfzon NXP · SNU Brain Functional Imaging Lab</p>
+            <p class="deep-item-gist">Gachon Neuroscience Institute · Golfzon NXP · SNU Brain Imaging Lab · Textbook &amp; Coding Education</p>
           </header>
           <div class="deep-body">
-            <h4>Neuroscience Research Institute, Gachon University · Researcher (Technical Research Personnel) · Nov 2017 – Dec 2019</h4>
             <ul class="case-list">
               <li class="case-item">
-                <div class="case-title">Proprietary Hospital PSG Format Reverse-Engineering &amp; Cleaning <span class="case-period">May 2018 – Dec 2019</span></div>
+                <div class="case-title">Gachon University Neuroscience Research Institute · Researcher (Tech Research Personnel) <span class="case-period">2017.11 – 2019.12</span></div>
                 <p class="case-desc">
-                  Reverse-engineered undocumented proprietary event files (<code>.tfn</code>) from hospital sleep-analysis software (TWin) to extract sleep, arousal, respiration, and snoring markers. Diagnosed <code>.edf</code> 6-second (1,200-sample @ 200Hz) fixed-block zero-padding, missing PAUSE events, and out-of-order stop markers for collaborating deep-learning sleep-EEG researchers.
+                  Reverse-engineered undocumented proprietary hospital polysomnography (PSG) formats (<code>.tfn</code>/<code>.edf</code>) to build a data cleansing pipeline for the deep-learning sleep EEG research team. Developed Fick 3D eye-rotation nonlinear optimization via Simulated Annealing (100 runs) + outlier-robust MAE, 7.0T fMRI &amp; 8K SSVEP visual perception (Samsung Electronics industry-academia), EEGLAB GLM analysis, eye-tracking/accommodation &amp; 4–8kHz IMU acquisition, plus a Bluetooth EEG Android app and Arduino ECG/PPG synchronized recorder.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">3D Eye Torsion &amp; Listing's Plane Nonlinear Optimization <span class="case-period">Oct 2018 – Jan 2019</span></div>
+                <div class="case-title">Golfzon Co., Ltd. — NXP Dev Team · Researcher (Tech Research Personnel) <span class="case-period">2016.08 – 2017.09</span></div>
                 <p class="case-desc">
-                  Built MATLAB 3D rotation-matrix alignment (Fick order, <code>center_rotm^-1 * rotm</code>) to re-center ocular torsion data, replacing linear fits plagued by local minima with a Simulated Annealing (100 restarts) + outlier-robust MAE estimator for Primary Position.
+                  Developed and operated VR simulators and built new VR attraction hardware/software systems. Implemented an HOTP-based hardware anti-piracy system and unified automated OTA network updates for VR operating systems, and collaborated in English with a UK VR studio.
                 </p>
               </li>
               <li class="case-item">
-                <div class="case-title">Samsung 8K SSVEP, 7T fMRI, EEG/EEGLAB &amp; High-Speed IMU <span class="case-period">2018 – 2019</span></div>
+                <div class="case-title">Seoul National University — Cognitive Science Brain Imaging Lab · Researcher <span class="case-period">2010.09 – 2016.06</span></div>
                 <p class="case-desc">
-                  Delivered an 8K uncompressed stimulus pipeline and Plusoptix PowerRef 3 autorefractor remote control (Samsung R&amp;D), 7.0T fMRI stimulus/trigger sync, EEGLAB/Biosig preprocessing and custom GLM scripts, and a 4–8kHz IMU logging/event-marking rig.
+                  Conducted HMD binocular-stimulus <strong>VEP/ERP EEG research</strong> (EEGLAB preprocessing, statistical testing, and simulated signal comparison across binocular disparity) and eye-movement cognitive-load quantification (blink, pupil size, fixation, saccade) with UI luminance confounding control (LG Electronics Smart TV UX). Contributed to KAIST fMRI, visual glare/ambient-adaptive HVS Dynamic Range (Samsung Electronics), sleep audiovisual stimulation (GeoMC), and primate experimental stimulus software; built a Java remote congenital heart diagnosis server (BonCouer — multipart ingestion, bandpass filtering, anonymous majority-vote review UI) and analyzed Nihon Kohden EEG &amp; CMS50E pulse oximeter protocols.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Chunjae Education — Middle School Computer Science Textbook Co-contributor <span class="case-period">2011.12 – 2012.12</span></div>
+                <p class="case-desc">
+                  Assisted with manuscript drafting, teacher's guides, and problem review for middle-school computer science textbooks.
+                </p>
+              </li>
+              <li class="case-item">
+                <div class="case-title">Coding &amp; Informatics Instructor <span class="case-period">2007 – 2019</span></div>
+                <p class="case-desc">
+                  Taught informatics and algorithms at Seongdong Office of Education Gifted Center (2007 Assistant Instructor · 2009–2014 Lead Instructor) and Pungseong Middle School (2019 After-School Instructor).
                 </p>
               </li>
             </ul>
-
-            <h4>NXP Development Team, Golfzon Co., Ltd. · Researcher (Technical Research Personnel) · Aug 2016 – Sep 2017</h4>
-            <ul class="case-list">
-              <li class="case-item">
-                <div class="case-title">HOTP Hardware Protection &amp; Automated VR OS Updates <span class="case-period">2016 – 2017</span></div>
-                <p class="case-desc">
-                  Built an HOTP-based hardware unauthorized-use protection solution and an integrated network auto-update system for VR rigs, alongside English technical collaboration with a UK VR studio and software for a Samsung VR neuro-adverse-effects study.
-                </p>
-              </li>
-            </ul>
-
-            <h4>Brain Functional Imaging Lab, Cognitive Science, Seoul National University · Researcher · Sep 2010 – Jun 2016</h4>
-            <ul class="case-list">
-              <li class="case-item">
-                <div class="case-title">Remote Cardiac-Anomaly Diagnostics Server — BonCouer <span class="case-period">Apr – May 2015</span></div>
-                <p class="case-desc">
-                  Built a Java server (<code>javax.mail</code> <code>MultipartStream</code>) ingesting mobile recordings, transcoding to MP3, and applying +30dB · 50–2,500Hz bandpass filtering—with raw-vs-filtered playback and anonymized majority-quorum physician review UI.
-                </p>
-              </li>
-              <li class="case-item">
-                <div class="case-title">Biosignal Protocol Analysis &amp; Industry R&amp;D <span class="case-period">2012 – 2016</span></div>
-                <p class="case-desc">
-                  Analyzed Nihon Kohden EEG and CMS50E Pulse Oximeter protocols, built KAIST fMRI binocular stereo COM-port control, evaluated VR/eye-tracker rigs, implemented Android stimulus/luminance tools for Samsung glare/HVS Dynamic Range studies, and delivered LG Smart TV UX R&amp;D.
-                </p>
-              </li>
-            </ul>
-          </div>
-        </article>
-
-        <!-- 09 Personal Projects & Teaching -->
-        <article class="deep-item" id="deep-personal">
-          <header class="deep-item-head">
-            <h3 class="deep-item-title">
-              <span class="deep-num">09</span>
-              <span class="deep-title">Personal Projects, Teaching &amp; Textbook Contribution</span>
-              <span class="deep-period">2009 – 2019</span>
-            </h3>
-            <p class="deep-item-gist">Freelance engineering (web, Arduino, EEG, BLE apps) · Coding instructor · Middle-school CS textbook</p>
-          </header>
-          <div class="deep-body">
-            <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="personal-table-caption">
-              <table>
-                <caption id="personal-table-caption">Personal Projects &amp; Technical Freelancing</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Period</th>
-                    <th scope="col">Project</th>
-                    <th scope="col">Description</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row" class="num">Oct – Nov 2019</th>
-                    <td data-label="Project">Online Travel Info Website</td>
-                    <td data-label="Description">Designed and built a commissioned travel-information web service</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">Nov 2018 – Apr 2019</th>
-                    <td data-label="Project">Albrain · ECG/PPG Dual-Sensor Rig</td>
-                    <td data-label="Description">Built Arduino biosignal hardware &amp; firmware (MAX3010x, USB Host Shield, DS3231 RTC) with handover</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">Nov 2017 – May 2018</th>
-                    <td data-label="Project">Albrain · Bluetooth EEG Android App</td>
-                    <td data-label="Description">Developed an Android app capturing and analyzing real-time EEG over Bluetooth</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">Jun – Aug 2016</th>
-                    <td data-label="Project">Glucose &amp; Diet Tracking App Renewal</td>
-                    <td data-label="Description">BLE glucometer Android app renewal (Android BLE ↔ SSL ↔ Linux/Node.js, SQLite)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">Dec 2011 – Dec 2012</th>
-                    <td data-label="Project">Chunjae Education CS Textbook</td>
-                    <td data-label="Description">Assisted authoring a middle-school CS textbook (drafts, teaching guides, exercises &amp; proofreading)</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <h4>Coding Education Instructor</h4>
-            <div class="table-wrapper" tabindex="0" role="region" aria-labelledby="teaching-table-caption">
-              <table>
-                <caption id="teaching-table-caption">Poongseong Middle School Coding Club &amp; Seongdong Gifted Education Center</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Year</th>
-                    <th scope="col">Institution / Course</th>
-                    <th scope="col">Curriculum</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row" class="num">2019</th>
-                    <td data-label="Institution / Course">Poongseong Middle School Coding Club</td>
-                    <td data-label="Curriculum">Hands-on micro:bit intro, IR remote Maqueen RC car, NeoPixel game, servo robotic arm, joystick &amp; LCD (Apr–Nov)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2014</th>
-                    <td data-label="Institution / Course">Seongdong Gifted Education Center</td>
-                    <td data-label="Curriculum">MIT App Inventor Android intro, project coaching &amp; assessment writing (May–Oct)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2013</th>
-                    <td data-label="Institution / Course">Seongdong Gifted Education Center</td>
-                    <td data-label="Curriculum">Small Basic fundamentals &amp; GUI controls, competition coaching &amp; assessment writing (Jun–Sep)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2012</th>
-                    <td data-label="Institution / Course">Seongdong Gifted Education Center</td>
-                    <td data-label="Curriculum">HTML &amp; JavaScript web basics, team project coaching &amp; gifted assessment writing (Apr–Sep)</td>
-                  </tr>
-                  <tr>
-                    <th scope="row" class="num">2009 – 2011</th>
-                    <td data-label="Institution / Course">Seongdong Gifted Education Center</td>
-                    <td data-label="Curriculum">Programming fundamentals (WIPI Clet, Java, Python) &amp; student project mentoring</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
           </div>
         </article>
       </div>
@@ -662,7 +380,7 @@
   </main>
 
   <footer class="site-footer">
-    <span class="site-footer-meta"><a href="index.html">← Resume Summary</a> · Last updated <span class="num">2026.12</span> · <a href="../details.html" hreflang="ko" lang="ko" data-lang-choice="ko">한국어</a></span>
+    <span class="site-footer-meta"><a href="index.html">← Resume Overview</a> · Last updated <span class="num">2026.12</span></span>
     <a class="site-footer-top" href="#overview">↑ Back to top</a>
   </footer>
 </body>

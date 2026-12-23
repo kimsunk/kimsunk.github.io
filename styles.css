@@ -813,7 +813,7 @@ code {
 }
 
 /* Airy Topic Blocks (non-dense scannable layout) */
-.deep-body .case-list {
+.case-list {
   list-style: none;
   padding-left: 0;
   margin-top: 0;
@@ -823,17 +823,17 @@ code {
   gap: 0.95rem;
 }
 
-.deep-body .case-list:last-child {
+.case-list:last-child {
   margin-bottom: 0;
 }
 
-.deep-body .case-item {
+.case-item {
   position: relative;
   padding-left: 1rem;
   margin-bottom: 0;
 }
 
-.deep-body .case-item::before {
+.case-item::before {
   content: "";
   position: absolute;
   left: 0.1rem;
@@ -845,7 +845,7 @@ code {
   opacity: 0.85;
 }
 
-.deep-body .case-title {
+.case-title {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -857,7 +857,7 @@ code {
   margin-bottom: 0.24rem;
 }
 
-.deep-body .case-period {
+.case-period {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 0.78rem;
@@ -865,14 +865,14 @@ code {
   color: var(--muted);
 }
 
-.deep-body .case-desc {
+.case-desc {
   margin: 0;
   font-size: 0.92rem;
   line-height: 1.66;
   color: var(--ink-secondary);
 }
 
-.deep-body .case-desc + .case-desc {
+.case-desc + .case-desc {
   margin-top: 0.28rem;
 }
 
@@ -1443,22 +1443,22 @@ tbody td {
     margin-bottom: 0.3rem;
   }
 
-  .deep-body .case-list {
+  .case-list {
     display: block;
     margin-bottom: 0.75rem;
   }
 
-  .deep-body .case-item {
+  .case-item {
     margin-bottom: 0.65rem;
     break-inside: avoid;
     page-break-inside: avoid;
   }
 
-  .deep-body .case-item:last-child {
+  .case-item:last-child {
     margin-bottom: 0;
   }
 
-  .deep-body .case-item::before {
+  .case-item::before {
     top: 0.5rem;
   }
 
